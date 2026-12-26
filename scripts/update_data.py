@@ -267,19 +267,15 @@ def fetch_bytes(url, timeout=20):
 
 
 def update_tse_stocks():
-    """JPX公式の東証上場銘柄一覧(data_j.xls)からプライム・スタンダード・グロース全銘柄を抽出"""
-    try:
-        import xlrd  # type: ignore
-    except ImportError:
-        print("[tse] xlrd not installed; skipping TSE stocks update")
-        return
+    """JPX公式の東証上場銘柄一覧(data_j.xls / .xlsx)からプライム・スタンダード・グロース全銘柄を抽出"""
+    import io
 
     jpx_page = "https://www.jpx.co.jp/markets/statistics-equities/misc/01.html"
     fallback_xls = "https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xls"
     xls_url = fallback_xls
     try:
         page_html = fetch_url(jpx_page, timeout=12)
-        m = re.search(r'href="([^"]*data_j\.xls[^"]*)"', page_html, re.IGNORECASE)
+        m = re.search(r'href="([^"]*data_j\.xlsx?[^"]*)"', page_html, re.IGNORECASE)
         if m:
             href = m.group(1)
             xls_url = urllib.parse.urljoin(jpx_page, href)
@@ -288,18 +284,43 @@ def update_tse_stocks():
 
     try:
         xls_bytes = fetch_bytes(xls_url, timeout=25)
-        wb = xlrd.open_workbook(file_contents=xls_bytes)
-        sheet = wb.sheet_by_index(0)
+        rows = []
+        # ZIP先頭バイト(PK)なら .xlsx (openpyxl)、そうでなければ旧 .xls (xlrd)
+        if xls_bytes[:2] == b"PK":
+            import openpyxl  # type: ignore
+            wb = openpyxl.load_workbook(io.BytesIO(xls_bytes), read_only=True, data_only=True)
+            ws = wb.active
+            for idx, r in enumerate(ws.iter_rows(values_only=True)):
+                if idx == 0 or not r or len(r) < 6:
+                    continue
+                rows.append((r[1], r[2], r[3], r[5]))
+            wb.close()
+        else:
+            import xlrd  # type: ignore
+            wb = xlrd.open_workbook(file_contents=xls_bytes)
+            sheet = wb.sheet_by_index(0)
+            for r in range(1, sheet.nrows):
+                rows.append((
+                    sheet.cell_value(r, 1),
+                    sheet.cell_value(r, 2),
+                    sheet.cell_value(r, 3),
+                    sheet.cell_value(r, 5),
+                ))
+
         stocks = []
-        for r in range(1, sheet.nrows):
-            raw_code = sheet.cell_value(r, 1)
-            code = str(int(raw_code)) if isinstance(raw_code, float) and raw_code.is_integer() else str(raw_code).strip()
-            name = str(sheet.cell_value(r, 2)).strip()
-            market_raw = str(sheet.cell_value(r, 3)).strip()
-            sector33 = str(sheet.cell_value(r, 5)).strip()
+        for raw_code, raw_name, raw_market, raw_sector in rows:
+            if raw_code is None or raw_name is None:
+                continue
+            code = (
+                str(int(raw_code))
+                if isinstance(raw_code, (int, float)) and float(raw_code).is_integer()
+                else str(raw_code).strip()
+            )
+            name = str(raw_name).strip()
+            market_raw = str(raw_market or "").strip()
+            sector33 = str(raw_sector or "").strip()
             if not code or not name:
                 continue
-            # 内国株式（プライム・スタンダード・グロース）およびETF/REIT除外で上場企業を対象
             if "プライム" in market_raw:
                 market = "プライム"
             elif "スタンダード" in market_raw:
@@ -327,7 +348,7 @@ def update_tse_stocks():
         else:
             print(f"[tse] unexpected row count ({len(stocks)}); keeping existing tse_stocks.json")
     except Exception as e:
-        print(f"[tse] failed to fetch/parse JPX xls: {e}")
+        print(f"[tse] failed to fetch/parse JPX file: {e}")
 
 
 if __name__ == "__main__":

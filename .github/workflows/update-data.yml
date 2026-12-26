@@ -23,8 +23,8 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install xlrd for JPX TSE list
-        run: pip install --quiet xlrd
+      - name: Install openpyxl and xlrd for JPX TSE list
+        run: pip install --quiet openpyxl xlrd
 
       - name: Fetch latest market data, news, and TSE stocks
         run: python scripts/update_data.py
