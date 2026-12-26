@@ -96,12 +96,12 @@
             <div class="filter-pills" id="news-category-pills"></div>
           </div>
 
-          <!-- 機能④: お気に入り銘柄の関連ニュース自動ピックアップ -->
+          <!-- 機能④: お気に入り銘柄の関連ニュース自動ピックアップ（東証上場企業検索対応） -->
           <div class="watchlist-panel">
             <div class="watchlist-top">
               <div class="watchlist-title">
                 <span>⭐ マイ注目銘柄</span>
-                <small>登録した銘柄に関係するニュースを自動で上部にピックアップします</small>
+                <span class="tse-count-badge" id="tse-count-badge">東証上場企業から検索</span>
               </div>
               <label class="watchlist-only-toggle">
                 <input type="checkbox" id="chk-watchlist-only" />
@@ -109,13 +109,24 @@
               </label>
             </div>
 
-            <div class="watchlist-chips-row">
-              <div class="watchlist-active-chips" id="watchlist-active-chips"></div>
-              <form class="watchlist-add-form" id="form-add-watch">
-                <input type="text" id="input-add-watch" class="watchlist-input" placeholder="好きな銘柄を追加（例：任天堂, キーエンス）" />
-                <button type="submit" class="btn btn-soft btn-sm">＋ 追加</button>
-              </form>
+            <div class="watchlist-search-wrap" id="watchlist-search-wrap">
+              <div class="watchlist-search-box">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input
+                  type="search"
+                  id="input-add-watch"
+                  class="watchlist-search-input"
+                  placeholder="東証上場企業を検索（例：任天堂、トヨタ、そにー、7203、銀行）"
+                  autocomplete="off"
+                  role="combobox"
+                  aria-expanded="false"
+                  aria-controls="watch-search-dropdown"
+                />
+              </div>
+              <div class="watch-search-dropdown hidden" id="watch-search-dropdown" role="listbox"></div>
             </div>
+
+            <div class="watchlist-active-chips" id="watchlist-active-chips"></div>
 
             <div class="watchlist-suggestions" id="watchlist-suggestions"></div>
           </div>

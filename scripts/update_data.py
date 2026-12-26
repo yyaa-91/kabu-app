@@ -18,6 +18,7 @@ ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT_DIR, "data")
 MARKET_PATH = os.path.join(DATA_DIR, "market.json")
 NEWS_PATH = os.path.join(DATA_DIR, "news.json")
+TSE_STOCKS_PATH = os.path.join(DATA_DIR, "tse_stocks.json")
 
 JST = datetime.timezone(datetime.timedelta(hours=9))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) KabuAppBot/1.0"
@@ -259,6 +260,77 @@ def update_news():
         print("[news] live fetch returned too few items; keeping existing news.json")
 
 
+def fetch_bytes(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def update_tse_stocks():
+    """JPX公式の東証上場銘柄一覧(data_j.xls)からプライム・スタンダード・グロース全銘柄を抽出"""
+    try:
+        import xlrd  # type: ignore
+    except ImportError:
+        print("[tse] xlrd not installed; skipping TSE stocks update")
+        return
+
+    jpx_page = "https://www.jpx.co.jp/markets/statistics-equities/misc/01.html"
+    fallback_xls = "https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xls"
+    xls_url = fallback_xls
+    try:
+        page_html = fetch_url(jpx_page, timeout=12)
+        m = re.search(r'href="([^"]*data_j\.xls[^"]*)"', page_html, re.IGNORECASE)
+        if m:
+            href = m.group(1)
+            xls_url = urllib.parse.urljoin(jpx_page, href)
+    except Exception as e:
+        print(f"[tse] index page lookup fallback: {e}")
+
+    try:
+        xls_bytes = fetch_bytes(xls_url, timeout=25)
+        wb = xlrd.open_workbook(file_contents=xls_bytes)
+        sheet = wb.sheet_by_index(0)
+        stocks = []
+        for r in range(1, sheet.nrows):
+            raw_code = sheet.cell_value(r, 1)
+            code = str(int(raw_code)) if isinstance(raw_code, float) and raw_code.is_integer() else str(raw_code).strip()
+            name = str(sheet.cell_value(r, 2)).strip()
+            market_raw = str(sheet.cell_value(r, 3)).strip()
+            sector33 = str(sheet.cell_value(r, 5)).strip()
+            if not code or not name:
+                continue
+            # 内国株式（プライム・スタンダード・グロース）およびETF/REIT除外で上場企業を対象
+            if "プライム" in market_raw:
+                market = "プライム"
+            elif "スタンダード" in market_raw:
+                market = "スタンダード"
+            elif "グロース" in market_raw:
+                market = "グロース"
+            else:
+                continue
+            if sector33 in ("-", ""):
+                sector33 = "その他"
+            stocks.append([code, name, sector33, market])
+
+        if len(stocks) >= 1000:
+            now_date = datetime.datetime.now(JST).strftime("%Y-%m-%d")
+            payload = {
+                "updatedAt": now_date,
+                "count": len(stocks),
+                "source": "JPX 東証上場銘柄一覧",
+                "stocks": stocks,
+            }
+            os.makedirs(DATA_DIR, exist_ok=True)
+            with open(TSE_STOCKS_PATH, "w", encoding="utf-8") as f:
+                json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
+            print(f"[tse] saved {len(stocks)} TSE listed companies from JPX")
+        else:
+            print(f"[tse] unexpected row count ({len(stocks)}); keeping existing tse_stocks.json")
+    except Exception as e:
+        print(f"[tse] failed to fetch/parse JPX xls: {e}")
+
+
 if __name__ == "__main__":
     update_market()
     update_news()
+    update_tse_stocks()

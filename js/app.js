@@ -16,6 +16,9 @@
     marketMeta: { updatedAt: '2026-12-26（最新確認済）', mode: 'verified_baseline' },
     newsPayload: Storage.loadNewsCache(),
     watchlist: Storage.loadWatchlist(),
+    tseStocks: [], // [code, name, sector, market]
+    searchResults: [],
+    searchHighlightIdx: -1,
     settings: Storage.loadSettings(),
     sim: { fx: 0, rate: 0, sox: 0 },
   };
@@ -592,6 +595,183 @@
     }).join('');
   }
 
+  // ==================== 東証上場企業マスター読込＆検索 ====================
+  function normalizeQuery(str) {
+    if (!str) return '';
+    // 全角英数字・記号を半角化、大文字→小文字、ひらがな→カタカナ変換
+    return String(str)
+      .normalize('NFKC')
+      .toLowerCase()
+      .replace(/[\u3041-\u3096]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 0x60))
+      .replace(/\s+/g, '');
+  }
+
+  async function loadTseStocks() {
+    try {
+      const res = await fetch(`./data/tse_stocks.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (res && res.ok) {
+        const data = await res.json();
+        if (Array.isArray(data.stocks) && data.stocks.length > 0) {
+          state.tseStocks = data.stocks.map((row) => ({
+            code: String(row[0] || ''),
+            name: String(row[1] || ''),
+            sector: String(row[2] || ''),
+            market: String(row[3] || ''),
+            normCode: normalizeQuery(row[0] || ''),
+            normName: normalizeQuery(row[1] || ''),
+            normSector: normalizeQuery(row[2] || ''),
+          }));
+          const badge = $('tse-count-badge');
+          if (badge) {
+            badge.textContent = `東証 ${state.tseStocks.length.toLocaleString()}社から検索`;
+          }
+          return;
+        }
+      }
+    } catch (e) {
+      // フォールバック
+    }
+    state.tseStocks = (Data.DEFAULT_WATCHLIST_CATALOG || []).map((c) => ({
+      code: c.code || '',
+      name: c.name,
+      sector: '',
+      market: 'プライム',
+      normCode: normalizeQuery(c.code || ''),
+      normName: normalizeQuery(c.name),
+      normSector: '',
+    }));
+  }
+
+  function buildKeywordsForTseStock(stock) {
+    const kws = new Set();
+    kws.add(stock.name);
+    if (stock.code) kws.add(stock.code);
+    const nfkcName = stock.name.normalize('NFKC');
+    kws.add(nfkcName);
+
+    // 社名から短縮呼称を自動抽出（例：「三菱UFJフィナンシャル・グループ」→「三菱UFJ」）
+    const shortName = nfkcName
+      .replace(/(ホールディングス|フィナンシャル・グループ|フィナンシャルグループ|グループ|コーポレーション|ジャパン|株式会社)$/g, '')
+      .replace(/・$/, '')
+      .trim();
+    if (shortName && shortName.length >= 2) kws.add(shortName);
+
+    // プリセット辞書に一致すればそれも追加
+    const catalogMatch = (Data.DEFAULT_WATCHLIST_CATALOG || []).find(
+      (c) => (stock.code && c.code === stock.code) || c.name === stock.name
+    );
+    if (catalogMatch && Array.isArray(catalogMatch.keywords)) {
+      catalogMatch.keywords.forEach((k) => kws.add(k));
+    }
+    return Array.from(kws);
+  }
+
+  function searchTseStocks(rawQuery) {
+    const q = normalizeQuery(rawQuery);
+    if (!q) return [];
+    const scored = [];
+    for (const s of state.tseStocks) {
+      let score = 0;
+      if (s.normCode === q) score = 100;
+      else if (s.normCode.startsWith(q)) score = 90;
+      else if (s.normName === q) score = 85;
+      else if (s.normName.startsWith(q)) score = 75;
+      else if (s.normName.includes(q)) score = 60;
+      else if (s.normSector && s.normSector.includes(q)) score = 35;
+      if (score > 0) {
+        // プライム上場を同点時にやや優先
+        if (s.market === 'プライム') score += 3;
+        scored.push({ stock: s, score });
+      }
+    }
+    scored.sort((a, b) => b.score - a.score || a.stock.code.localeCompare(b.stock.code));
+    return scored.slice(0, 12).map((x) => x.stock);
+  }
+
+  function addTseStockToWatchlist(stock) {
+    const already = state.watchlist.some(
+      (w) => (stock.code && w.code === stock.code) || w.name === stock.name
+    );
+    if (already) {
+      toast(`「${stock.name}」はすでに注目銘柄に登録されています`, 'info');
+      closeSearchDropdown();
+      return;
+    }
+    state.watchlist.push({
+      id: `tse_${stock.code || Date.now().toString(36)}`,
+      name: stock.name,
+      code: stock.code,
+      sector: stock.sector,
+      market: stock.market,
+      keywords: buildKeywordsForTseStock(stock),
+    });
+    Storage.saveWatchlist(state.watchlist);
+    $('input-add-watch').value = '';
+    closeSearchDropdown();
+    toast(`「${stock.name} (${stock.code})」を注目銘柄に追加しました`, 'success');
+    renderNews();
+  }
+
+  function closeSearchDropdown() {
+    const dd = $('watch-search-dropdown');
+    const inp = $('input-add-watch');
+    if (dd) dd.classList.add('hidden');
+    if (inp) inp.setAttribute('aria-expanded', 'false');
+    state.searchResults = [];
+    state.searchHighlightIdx = -1;
+  }
+
+  function renderSearchDropdown(rawQuery) {
+    const dd = $('watch-search-dropdown');
+    const inp = $('input-add-watch');
+    const trimmed = (rawQuery || '').trim();
+    if (!trimmed) {
+      closeSearchDropdown();
+      return;
+    }
+
+    const matches = searchTseStocks(trimmed);
+    state.searchResults = matches;
+    state.searchHighlightIdx = matches.length > 0 ? 0 : -1;
+
+    if (matches.length === 0) {
+      dd.innerHTML = `<div class="watch-search-empty">「${escapeHtml(trimmed)}」に一致する東証上場企業が見つかりませんでした（銘柄コード4桁やカタカナでも検索できます）</div>`;
+    } else {
+      dd.innerHTML = matches
+        .map((s, idx) => {
+          const isAdded = state.watchlist.some(
+            (w) => (s.code && w.code === s.code) || w.name === s.name
+          );
+          const mCls =
+            s.market === 'プライム' ? 'prime' : s.market === 'スタンダード' ? 'standard' : 'growth';
+          return `
+            <button type="button" class="watch-search-item ${idx === state.searchHighlightIdx ? 'highlighted' : ''}" data-idx="${idx}" role="option">
+              <div class="watch-search-left">
+                <span class="stock-code-pill mono">${escapeHtml(s.code)}</span>
+                <span class="stock-name-main">${escapeHtml(s.name)}</span>
+                <span class="stock-meta-tags">
+                  <span class="market-tag ${mCls}">${escapeHtml(s.market)}</span>
+                  <span>${escapeHtml(s.sector)}</span>
+                </span>
+              </div>
+              <span class="watch-add-status ${isAdded ? 'added' : 'addable'}">${isAdded ? '✓ 登録済' : '＋ 追加'}</span>
+            </button>
+          `;
+        })
+        .join('');
+
+      dd.querySelectorAll('.watch-search-item').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const picked = state.searchResults[Number(btn.dataset.idx)];
+          if (picked) addTseStockToWatchlist(picked);
+        });
+      });
+    }
+
+    dd.classList.remove('hidden');
+    inp.setAttribute('aria-expanded', 'true');
+  }
+
   // ==================== 機能④: お気に入り銘柄パネル＆ニュースマッチング ====================
   function getMatchedWatchlist(item) {
     const hay = `${item.title || ''} ${item.summary || ''} ${item.category || ''}`.toLowerCase();
@@ -906,31 +1086,53 @@
       });
     });
 
-    // マイ注目銘柄
+    // マイ注目銘柄（東証上場企業オートコンプリート検索）
     $('chk-watchlist-only').addEventListener('change', (e) => {
       state.watchlistOnly = e.target.checked;
       renderNews();
     });
-    $('form-add-watch').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const raw = ($('input-add-watch').value || '').trim();
-      if (!raw) return;
-      if (state.watchlist.some((w) => w.name === raw)) {
-        toast(`「${raw}」はすでに登録されています`, 'info');
-        return;
+
+    const searchInput = $('input-add-watch');
+    searchInput.addEventListener('input', (e) => {
+      renderSearchDropdown(e.target.value);
+    });
+    searchInput.addEventListener('focus', (e) => {
+      if ((e.target.value || '').trim()) {
+        renderSearchDropdown(e.target.value);
       }
-      const catalogMatch = (Data.DEFAULT_WATCHLIST_CATALOG || []).find(
-        (c) => c.name.includes(raw) || c.keywords.includes(raw)
-      );
-      state.watchlist.push(
-        catalogMatch
-          ? { id: catalogMatch.id + '_' + Date.now(), name: raw, code: catalogMatch.code, keywords: [raw, ...catalogMatch.keywords] }
-          : { id: 'custom_' + Date.now().toString(36), name: raw, code: '', keywords: [raw] }
-      );
-      Storage.saveWatchlist(state.watchlist);
-      $('input-add-watch').value = '';
-      toast(`「${raw}」を注目銘柄に追加しました`, 'success');
-      renderNews();
+    });
+    searchInput.addEventListener('keydown', (e) => {
+      const dd = $('watch-search-dropdown');
+      if (dd.classList.contains('hidden') || state.searchResults.length === 0) return;
+
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        state.searchHighlightIdx = (state.searchHighlightIdx + 1) % state.searchResults.length;
+        dd.querySelectorAll('.watch-search-item').forEach((el, i) =>
+          el.classList.toggle('highlighted', i === state.searchHighlightIdx)
+        );
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        state.searchHighlightIdx =
+          (state.searchHighlightIdx - 1 + state.searchResults.length) % state.searchResults.length;
+        dd.querySelectorAll('.watch-search-item').forEach((el, i) =>
+          el.classList.toggle('highlighted', i === state.searchHighlightIdx)
+        );
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        const picked =
+          state.searchResults[state.searchHighlightIdx >= 0 ? state.searchHighlightIdx : 0];
+        if (picked) addTseStockToWatchlist(picked);
+      } else if (e.key === 'Escape') {
+        closeSearchDropdown();
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      const wrap = $('watchlist-search-wrap');
+      if (wrap && !wrap.contains(e.target)) {
+        closeSearchDropdown();
+      }
     });
 
     // 棒グラフ表示モード切替（金額推移 / 前日比の上下）
@@ -961,6 +1163,7 @@
     renderAll();
     bindEvents();
     fetchLiveAll(false, true);
+    loadTseStocks();
     setInterval(() => fetchLiveAll(true, true), 15 * 60 * 1000);
 
     // PWA Service Worker 登録（HTTP/HTTPS環境のみ）

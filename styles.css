@@ -821,12 +821,159 @@ html, body {
   cursor: pointer;
 }
 
-.watchlist-chips-row {
+.tse-count-badge {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--accent);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.watchlist-search-wrap {
+  position: relative;
+}
+
+.watchlist-search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-strong);
+  border-radius: 12px;
+  padding: 4px 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.watchlist-search-box:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+.search-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.watchlist-search-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 8px 0;
+  font-family: inherit;
+}
+
+.watchlist-search-input:focus {
+  outline: none;
+}
+
+.watch-search-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.2);
+  max-height: 360px;
+  overflow-y: auto;
+  z-index: 60;
+  padding: 6px;
+}
+
+.watch-search-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  text-align: left;
+  padding: 11px 14px;
+  border-radius: 10px;
+  cursor: pointer;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
+  font-family: inherit;
+  transition: background 0.12s ease;
+}
+
+.watch-search-item:hover,
+.watch-search-item.highlighted {
+  background: var(--bg-subtle);
+}
+
+.watch-search-left {
+  display: flex;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px 10px;
+  min-width: 0;
+}
+
+.stock-code-pill {
+  font-size: 13.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.stock-name-main {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.stock-meta-tags {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.market-tag {
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.market-tag.prime { background: var(--accent-bg); color: var(--accent); }
+.market-tag.standard { background: var(--bull-bg); color: var(--bull-text); }
+.market-tag.growth { background: var(--neutral-bg); color: var(--neutral-text); }
+
+.watch-add-status {
+  font-size: 13.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.watch-add-status.addable {
+  background: var(--accent);
+  color: #fff;
+}
+
+.watch-add-status.added {
+  background: var(--bull-bg);
+  color: var(--bull-text);
+  border: 1px solid var(--bull-border);
+}
+
+.watch-search-empty {
+  padding: 16px 14px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+  text-align: center;
 }
 
 .watchlist-active-chips {

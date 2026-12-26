@@ -23,14 +23,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Fetch latest market data and news
+      - name: Install xlrd for JPX TSE list
+        run: pip install --quiet xlrd
+
+      - name: Fetch latest market data, news, and TSE stocks
         run: python scripts/update_data.py
 
       - name: Commit and push updated data
         run: |
           git config user.name "KabuApp Auto Updater"
           git config user.email "kabu-app-bot@users.noreply.github.com"
-          git add data/market.json data/news.json
+          git add data/market.json data/news.json data/tse_stocks.json
           if git diff --staged --quiet; then
             echo "No data changes to commit."
           else
