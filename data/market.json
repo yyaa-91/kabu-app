@@ -1,0 +1,83 @@
+{
+  "updatedAt": "2026-12-26 17:45",
+  "liveCount": 0,
+  "mode": "verified_baseline",
+  "indicators": [
+    {
+      "id": "nk225",
+      "name": "日経平均株価",
+      "subName": "夜間先物 60,140円",
+      "unit": "円",
+      "value": "60,245.04",
+      "rawPrice": 60245.04,
+      "change": "-370.35 (-0.61%)",
+      "direction": "down",
+      "source": "日経終値（12/25確定）",
+      "history": [
+        { "date": "12/18", "value": 60482.35, "diff": 716.39 },
+        { "date": "12/21", "value": 61438.76, "diff": 956.41 },
+        { "date": "12/22", "value": 61013.60, "diff": -425.16 },
+        { "date": "12/23", "value": 60196.63, "diff": -816.97 },
+        { "date": "12/24", "value": 60615.39, "diff": 418.76 },
+        { "date": "12/25", "value": 60245.04, "diff": -370.35 }
+      ]
+    },
+    {
+      "id": "usdjpy",
+      "name": "USD/JPY（ドル円）",
+      "subName": "161円台後半で推移",
+      "unit": "円",
+      "value": "161.65",
+      "rawPrice": 161.65,
+      "change": "+0.35 (+0.22%)",
+      "direction": "up",
+      "source": "為替実勢（直近推移）",
+      "history": [
+        { "date": "12/18", "value": 160.85, "diff": 0.45 },
+        { "date": "12/21", "value": 161.20, "diff": 0.35 },
+        { "date": "12/22", "value": 161.55, "diff": 0.35 },
+        { "date": "12/23", "value": 161.10, "diff": -0.45 },
+        { "date": "12/24", "value": 161.30, "diff": 0.20 },
+        { "date": "12/25", "value": 161.65, "diff": 0.35 }
+      ]
+    },
+    {
+      "id": "us10y",
+      "name": "米10年債利回り",
+      "subName": "5%台で高止まり",
+      "unit": "%",
+      "value": "5.02",
+      "rawPrice": 5.02,
+      "change": "+0.03",
+      "direction": "up",
+      "source": "米国債利回り（直近推移）",
+      "history": [
+        { "date": "12/18", "value": 4.94, "diff": 0.05 },
+        { "date": "12/21", "value": 4.98, "diff": 0.04 },
+        { "date": "12/22", "value": 5.04, "diff": 0.06 },
+        { "date": "12/23", "value": 4.97, "diff": -0.07 },
+        { "date": "12/24", "value": 4.99, "diff": 0.02 },
+        { "date": "12/25", "value": 5.02, "diff": 0.03 }
+      ]
+    },
+    {
+      "id": "sox",
+      "name": "SOX指数（半導体）",
+      "subName": "米フィラデルフィア半導体",
+      "unit": "pt",
+      "value": "9,743.25",
+      "rawPrice": 9743.25,
+      "change": "-88.01 (-0.90%)",
+      "direction": "down",
+      "source": "SOX終値（12/24確定）",
+      "history": [
+        { "date": "12/17", "value": 10040.50, "diff": 215.30 },
+        { "date": "12/18", "value": 10142.80, "diff": 102.30 },
+        { "date": "12/21", "value": 9985.10, "diff": -157.70 },
+        { "date": "12/22", "value": 9890.40, "diff": -94.70 },
+        { "date": "12/23", "value": 9831.26, "diff": -59.14 },
+        { "date": "12/24", "value": 9743.25, "diff": -88.01 }
+      ]
+    }
+  ]
+}

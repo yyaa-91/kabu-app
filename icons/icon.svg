@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- 明るく可愛い空色〜パステルブルー背景 -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="48%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+
+    <radialGradient id="bgGlow" cx="28%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- 上昇チャート下の淡い光 -->
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- ぷっくりカブ本体の立体グラデーション -->
+    <radialGradient id="kabuBody" cx="38%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#fffdf7" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </radialGradient>
+
+    <!-- 若葉のグラデーション -->
+    <linearGradient id="leafMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac" />
+      <stop offset="55%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <linearGradient id="leafSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bef264" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    <!-- 上昇矢印のゴールドグラデーション -->
+    <linearGradient id="arrowGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#fef08a" />
+    </linearGradient>
+
+    <!-- ソフトシャドウ -->
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#1e3a8a" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <!-- フルブリード背景（iOS/Androidマスク対応） -->
+  <rect width="512" height="512" fill="url(#bgGrad)" />
+  <rect width="512" height="512" fill="url(#bgGlow)" />
+
+  <!-- さりげない背景の装飾ドット -->
+  <circle cx="88" cy="116" r="14" fill="#ffffff" fill-opacity="0.18" />
+  <circle cx="428" cy="396" r="22" fill="#ffffff" fill-opacity="0.14" />
+  <circle cx="96" cy="404" r="10" fill="#ffffff" fill-opacity="0.16" />
+
+  <!-- 右肩上がりの折れ線グラフ（ライン＆矢印） -->
+  <path d="M 72 384 L 154 334 L 222 356 L 344 218 L 414 148"
+        fill="none" stroke="url(#arrowGrad)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#softShadow)" />
+  <!-- 上昇矢印の先端 -->
+  <path d="M 366 144 L 424 138 L 418 196"
+        fill="none" stroke="#fef08a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#softShadow)" />
+
+  <!-- カブ（株）キャラクター本体グループ -->
+  <g filter="url(#softShadow)">
+    <!-- 葉っぱ（左・右・中央） -->
+    <path d="M 244 198 C 202 184, 174 132, 198 106 C 220 84, 250 132, 252 190 Z" fill="url(#leafSide)" />
+    <path d="M 268 198 C 310 184, 338 132, 314 106 C 292 84, 262 132, 260 190 Z" fill="url(#leafSide)" />
+    <path d="M 256 196 C 228 156, 224 94, 256 78 C 288 94, 284 156, 256 196 Z" fill="url(#leafMain)" />
+    <!-- 葉っぱのツヤ -->
+    <path d="M 256 106 L 256 170" stroke="#dcfce7" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+
+    <!-- カブのぷっくり丸い体＋ちょこんとした根っこ -->
+    <path d="M 256 184
+             C 332 184, 372 238, 368 302
+             C 364 362, 314 398, 274 404
+             C 265 406, 263 428, 256 438
+             C 249 428, 247 406, 238 404
+             C 198 398, 148 362, 144 302
+             C 140 238, 180 184, 256 184 Z"
+          fill="url(#kabuBody)" />
+
+    <!-- 上部の光沢ハイライト -->
+    <ellipse cx="210" cy="236" rx="28" ry="15" transform="rotate(-24 210 236)" fill="#ffffff" opacity="0.92" />
+
+    <!-- かわいいピンクのほっぺ -->
+    <ellipse cx="196" cy="316" rx="20" ry="12" fill="#fda4af" opacity="0.75" />
+    <ellipse cx="316" cy="316" rx="20" ry="12" fill="#fda4af" opacity="0.75" />
+
+    <!-- つぶらな瞳（左・右）＋キラキラ -->
+    <circle cx="218" cy="292" r="14" fill="#1e293b" />
+    <circle cx="213" cy="286" r="5" fill="#ffffff" />
+    <circle cx="222" cy="297" r="2.3" fill="#ffffff" />
+
+    <circle cx="294" cy="292" r="14" fill="#1e293b" />
+    <circle cx="289" cy="286" r="5" fill="#ffffff" />
+    <circle cx="298" cy="297" r="2.3" fill="#ffffff" />
+
+    <!-- にっこり笑顔 -->
+    <path d="M 240 310 Q 256 328 272 310" fill="none" stroke="#1e293b" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- キラキラ星（右上＆左下） -->
+  <path d="M 358 76 L 365 94 L 383 101 L 365 108 L 358 126 L 351 108 L 333 101 L 351 94 Z" fill="#ffffff" opacity="0.96" />
+  <path d="M 118 176 L 123 188 L 135 193 L 123 198 L 118 210 L 113 198 L 101 193 L 113 188 Z" fill="#fef08a" opacity="0.96" />
+</svg>

@@ -1,0 +1,39 @@
+name: Update Market & News Data
+
+on:
+  schedule:
+    # 毎日 日本時間 07:30（寄り付き前）・12:00（昼休み）・16:00（大引け後）に自動更新
+    - cron: '30 22 * * *'
+    - cron: '0 3 * * *'
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest market data and news
+        run: python scripts/update_data.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "KabuApp Auto Updater"
+          git config user.email "kabu-app-bot@users.noreply.github.com"
+          git add data/market.json data/news.json
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore: update market and news data"
+            git push
+          fi

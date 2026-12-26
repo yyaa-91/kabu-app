@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+  <title>株アプリ｜日経平均・主要指標＆最新ニュースまとめ</title>
+  <meta name="application-name" content="株アプリ" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="株アプリ" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#38bdf8" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- シンプルなトップヘッダー -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <img src="./icons/icon-192.png" alt="株アプリ アイコン" class="brand-icon-img" width="46" height="46" />
+          <div class="brand-text">
+            <h1>株アプリ</h1>
+            <span class="brand-sub">日経平均の主要指標・最新ニュース・セクター温度感</span>
+          </div>
+        </div>
+
+        <nav class="simple-tabs" role="tablist" aria-label="表示切替">
+          <button class="simple-tab-btn active" data-tab="market" role="tab" aria-selected="true" type="button">
+            📈 指標・ニュース
+          </button>
+          <button class="simple-tab-btn" data-tab="sector" role="tab" aria-selected="false" type="button">
+            🌡️ セクター温度感
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <div class="clock-box">
+            <span class="session-pill" id="live-session-badge">確認中</span>
+            <span class="clock-time mono" id="live-clock">--:-- JST</span>
+          </div>
+          <button class="btn btn-primary" id="btn-refresh-all" type="button">
+            <span id="refresh-icon">🔄</span> 最新に更新
+          </button>
+          <button class="btn btn-ghost btn-icon" id="btn-toggle-theme" type="button" title="ライト／ダーク切替" aria-label="テーマ切替">
+            <span id="theme-icon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <!-- ==================== TAB 1: 指標・ニュース ==================== -->
+      <div class="tab-view active" id="view-market">
+        <!-- 機能⑤: 1行イベント・カウントダウンバー -->
+        <section class="countdown-bar" aria-label="次の重要イベントカウントダウン">
+          <div class="countdown-label">📅 次回注目</div>
+          <div class="countdown-items" id="countdown-items">
+            <!-- JSでイベントカウントダウンピルを描画 -->
+          </div>
+        </section>
+
+        <!-- 1. 主要マーケット指標（折れ線グラフ付き） -->
+        <section class="section-block" aria-labelledby="heading-market">
+          <div class="section-header">
+            <div>
+              <h2 id="heading-market">📈 主要マーケット指標（直近6営業日の推移）</h2>
+              <p class="section-sub" id="market-sync-meta">最新データを読み込んでいます...</p>
+            </div>
+            <div class="chart-mode-bar">
+              <div class="chart-mode-switch" id="chart-mode-switch" role="group" aria-label="グラフ表示切替">
+                <button type="button" class="chart-mode-btn active" data-mode="price">📈 金額推移</button>
+                <button type="button" class="chart-mode-btn" data-mode="diff">↕️ 前日比の上下</button>
+              </div>
+              <span class="auto-badge">毎日・自動更新ON</span>
+            </div>
+          </div>
+
+          <div class="indicator-grid" id="indicator-grid">
+            <!-- JSで4指標＋折れ線グラフカードを描画 -->
+          </div>
+        </section>
+
+        <!-- 2. 日経平均に影響しそうな最新ニュースまとめ ＋ 機能④ お気に入り銘柄 -->
+        <section class="section-block" aria-labelledby="heading-news">
+          <div class="section-header news-header-row">
+            <div>
+              <h2 id="heading-news">📰 日経平均に影響しそうな最新ニュースまとめ</h2>
+              <p class="section-sub" id="news-sync-status">最新の関連ニュースを自動収集しています...</p>
+            </div>
+            <div class="filter-pills" id="news-category-pills"></div>
+          </div>
+
+          <!-- 機能④: お気に入り銘柄の関連ニュース自動ピックアップ -->
+          <div class="watchlist-panel">
+            <div class="watchlist-top">
+              <div class="watchlist-title">
+                <span>⭐ マイ注目銘柄</span>
+                <small>登録した銘柄に関係するニュースを自動で上部にピックアップします</small>
+              </div>
+              <label class="watchlist-only-toggle">
+                <input type="checkbox" id="chk-watchlist-only" />
+                <span>注目銘柄の関連ニュースだけ表示 (<span id="watchlist-match-count">0</span>件)</span>
+              </label>
+            </div>
+
+            <div class="watchlist-chips-row">
+              <div class="watchlist-active-chips" id="watchlist-active-chips"></div>
+              <form class="watchlist-add-form" id="form-add-watch">
+                <input type="text" id="input-add-watch" class="watchlist-input" placeholder="好きな銘柄を追加（例：任天堂, キーエンス）" />
+                <button type="submit" class="btn btn-soft btn-sm">＋ 追加</button>
+              </form>
+            </div>
+
+            <div class="watchlist-suggestions" id="watchlist-suggestions"></div>
+          </div>
+
+          <div class="news-grid" id="daily-news-grid">
+            <!-- JSで最新ニュースカードを描画 -->
+          </div>
+
+          <div class="news-more-wrap hidden" id="news-more-wrap">
+            <button type="button" class="btn btn-ghost" id="btn-news-toggle-more">さらにニュースを見る</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== TAB 2: セクター別 温度感＆シミュレーター ==================== -->
+      <div class="tab-view" id="view-sector">
+        <section class="section-block" aria-labelledby="heading-sectors">
+          <div class="section-header">
+            <div>
+              <h2 id="heading-sectors">🌡️ セクター別 温度感</h2>
+              <p class="section-sub">今日の相場環境から4つの主要セクターの追い風・向かい風をまとめています</p>
+            </div>
+            <span class="date-badge" id="today-date-label">本日の市況</span>
+          </div>
+
+          <!-- 機能①: もし為替や金利が動いたら？かんたんシミュレーター -->
+          <div class="simulator-box" id="simulator-box">
+            <div class="simulator-head">
+              <div class="simulator-title-row">
+                <span class="sim-icon">🎛️</span>
+                <div>
+                  <strong>もし為替や金利が動いたら？ かんたんシミュレーター</strong>
+                  <span class="sim-sub">スライダーを動かすと、下の4セクター温度感と日経平均の反応がリアルタイムに変わります</span>
+                </div>
+              </div>
+              <div class="sim-head-right">
+                <span class="sim-active-badge hidden" id="sim-active-badge">シミュレーション中</span>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-sim-reset">🔄 現在に戻す</button>
+              </div>
+            </div>
+
+            <div class="sim-presets">
+              <span class="sim-presets-label">ワンクリックで試す：</span>
+              <button type="button" class="sim-preset-btn" data-fx="-3" data-rate="0" data-sox="-1">急激な円高（-3円）</button>
+              <button type="button" class="sim-preset-btn" data-fx="1.5" data-rate="0.25" data-sox="-2">米金利急騰（+0.25%）</button>
+              <button type="button" class="sim-preset-btn" data-fx="1" data-rate="-0.1" data-sox="4">SOX急騰（+4%）</button>
+              <button type="button" class="sim-preset-btn" data-fx="-2.5" data-rate="-0.15" data-sox="-3.5">リスクオフ株安＆円高</button>
+            </div>
+
+            <div class="sim-sliders">
+              <div class="sim-slider-item">
+                <div class="sim-slider-top">
+                  <label for="sim-fx">USD/JPY（ドル円）</label>
+                  <span class="sim-val mono" id="sim-fx-val">±0.0円（現在値）</span>
+                </div>
+                <input type="range" id="sim-fx" min="-5" max="5" step="0.5" value="0" />
+                <div class="sim-scale"><span>-5円（円高）</span><span>現在</span><span>+5円（円安）</span></div>
+              </div>
+
+              <div class="sim-slider-item">
+                <div class="sim-slider-top">
+                  <label for="sim-rate">米10年債利回り</label>
+                  <span class="sim-val mono" id="sim-rate-val">±0.00%（現在値）</span>
+                </div>
+                <input type="range" id="sim-rate" min="-0.3" max="0.3" step="0.05" value="0" />
+                <div class="sim-scale"><span>-0.30%（低下）</span><span>現在</span><span>+0.30%（上昇）</span></div>
+              </div>
+
+              <div class="sim-slider-item">
+                <div class="sim-slider-top">
+                  <label for="sim-sox">SOX指数（半導体）</label>
+                  <span class="sim-val mono" id="sim-sox-val">±0.0%（現在値）</span>
+                </div>
+                <input type="range" id="sim-sox" min="-5" max="5" step="0.5" value="0" />
+                <div class="sim-scale"><span>-5%（下落）</span><span>現在</span><span>+5%（上昇）</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mood-banner" id="daily-mood-banner">
+            <div class="mood-header-row">
+              <div class="mood-title" id="daily-mood-title">今日の日本株ムードを判定中...</div>
+              <span class="mood-impact-pill hidden mono" id="sim-nikkei-impact"></span>
+            </div>
+            <p class="mood-desc" id="daily-mood-desc"></p>
+          </div>
+
+          <div class="sector-grid" id="sector-weather-grid">
+            <!-- JSで4セクターカードを描画 -->
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- モーダル: ニュース要点 / イベント詳細 共用 -->
+  <div class="modal-backdrop hidden" id="modal-news-detail">
+    <div class="modal-box modal-wide">
+      <div class="modal-header">
+        <h3 id="modal-news-title">詳細</h3>
+        <button class="modal-close" data-close="modal-news-detail" type="button" aria-label="閉じる">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-news-body"></div>
+    </div>
+  </div>
+
+  <!-- トースト通知 -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/analyzer.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
