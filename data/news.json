@@ -1,32 +1,54 @@
 {
-  "updatedAt": "2026-12-27 10:45",
+  "updatedAt": "2026-12-27 18:46",
   "liveCount": 15,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_14728478",
-      "title": "日経平均株価の指数情報・推移",
-      "summary": "日経平均株価の指数情報・推移 Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "2026-12-27 08:45",
-      "sortKey": 1798328726,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_57641458",
+      "id": "rss_67614192",
       "title": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論",
       "summary": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論 日本経済新聞",
       "source": "日本経済新聞",
-      "publishedAt": "2026-12-27 08:23",
-      "sortKey": 1798327425,
+      "publishedAt": "2026-12-27 17:21",
+      "sortKey": 1798359662,
       "category": "日経・相場",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BUDI2MFdBRk5raHZ6czgwemxxNHJpR05teVpweWtweFpMcWVmR2NpS3BHb0NPQkRKSEotTFRUVzZWSVhraDFfYUdHQVA0dkNLODM4c2RjRDA1UQ?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_86338284",
+      "id": "rss_41140751",
+      "title": "GX 日経平均株主還元40-日本株式【465A】：株価・株式情報（夜間PTS含む）",
+      "summary": "GX 日経平均株主還元40-日本株式【465A】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2026-12-27 16:08",
+      "sortKey": 1798355281,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hTDBSN0RBaElwbHhkaEpCWEtubnNMdzZFNkRJYkJ1bVl5eTdwdHdMaV9uLTF5U1dtSTl6ZUVoc1hHLXhRLV9MeDY0UHM1a1ZRUEE?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_37864633",
+      "title": "中東リスクで「新築が建たない」×日銀の「利上げ」…不動産市場激変期に、“中古アパート”が再脚光を浴びる理由",
+      "summary": "中東リスクで「新築が建たない」×日銀の「利上げ」…不動産市場激変期に、“中古アパート”が再脚光を浴びる理由 Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-27 16:00",
+      "sortKey": 1798354835,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWkdfQVBJZ01mRy1KNEZYQkZod2luaTNabGJyQjBuZGt1ekY5NVBSWnFyMDBDOXRzSW42TXlyQWRFNTdyZFF3dzJJbTlRaWxkNTFKZTdGT2gyMi1mN1loNzduMHlHcVYwMm84M0JvYUF4Q2dHTmpTSEo3ZGxUZWs?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_23886627",
+      "title": "ｉシェアーズ 日本株 医薬品 トップ １０ ＥＴＦ （ＭＳＣＩ）[707A]の市場価格は「日経会社情報DIGITAL」。",
+      "summary": "ｉシェアーズ 日本株 医薬品 トップ １０ ＥＴＦ （ＭＳＣＩ）[707A]の市場価格は「日経会社情報DIGITAL」。 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-27 14:47",
+      "sortKey": 1798350473,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYUjN2d2VhY0RvZnpiWlM2aEhMcE5UZ0FjSEJITFJETXNycEgxY01DV2d4Rmt0VEluNVdrTkVYQWd2cnVkbXJmejdOOFA2YlN3MVRrZ3J2d2hxVkNBR2ZybUlIa3d2dw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_76165155",
       "title": "残り3日！2027年初の\"勢い\"を左右する日経平均株価の注目点",
       "summary": "残り3日！2027年初の\"勢い\"を左右する日経平均株価の注目点 四季報オンライン",
       "source": "四季報オンライン",
@@ -37,7 +59,7 @@
       "isLive": true
     },
     {
-      "id": "rss_50687591",
+      "id": "rss_63218534",
       "title": "【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ EV用電池ほか事業全般が好調の｢パナソニックHD｣、高い進捗率で通期計画を上方修正した｢TDK｣に注目！",
       "summary": "【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ EV用電池ほか事業全般が好調の｢パナソニックHD｣、高い進捗率で通期計画を上方修正した｢TDK｣に注目！ ダイヤモンド・オンライン",
       "source": "ダイヤモンド・オンライン",
@@ -48,7 +70,18 @@
       "isLive": true
     },
     {
-      "id": "rss_24720447",
+      "id": "rss_98420509",
+      "title": "来週のドル円相場はどうなる？12/28週のイベント予定「東京都区部CPIは3％台に！年末年始の薄商いで162円台を試すか？FOMC議事要旨に注目」 2026年12月27日",
+      "summary": "来週のドル円相場はどうなる？12/28週のイベント予定「東京都区部CPIは3％台に！年末年始の薄商いで162円台を試すか？FOMC議事要旨に注目」 2026年12月27日 外為どっとコム",
+      "source": "外為どっとコム",
+      "publishedAt": "2026-12-27 07:01",
+      "sortKey": 1798322489,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wa1lOWTFSSW9ZLXNSLWhablNDQ0VPM0U4QkEwZW8xZ2k2c0Z2ODM5aWQ5cG1wb2llcXFDbzVaSHdWMmZUdU9ZeWprS1Zkd1kyR0JTMFRhTlJoa3JHQlFDS1NfUQ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_90135804",
       "title": "日銀の年3回利上げで不動産市況に変化 「売れる」マンション価格の分水嶺は2億円？〈新聞記者ラジオ〉",
       "summary": "日銀の年3回利上げで不動産市況に変化 「売れる」マンション価格の分水嶺は2億円？〈新聞記者ラジオ〉 東京新聞",
       "source": "東京新聞",
@@ -59,18 +92,7 @@
       "isLive": true
     },
     {
-      "id": "rss_73030082",
-      "title": "AIファンドマネジャー登場、運用の限界突破と「ギュられる」若手",
-      "summary": "AIファンドマネジャー登場、運用の限界突破と「ギュられる」若手 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-27 05:00",
-      "sortKey": 1798315200,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxZEFreExFUU9BUEIxZmtSTC1EN056ajFpS0lPMlJpMFdDZ0JuRlpxUklnc09zT1ZEM2ROYU5sV2F1bGJkbWtHa1p1TkZiVHBPSnBnYmZsbkdZMUpKNndfQ21sdy1YdmxibEozRg?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_69172501",
+      "id": "rss_91291098",
       "title": "（５）日銀利上げ ３７年ぶり３回、急ピッチ",
       "summary": "（５）日銀利上げ ３７年ぶり３回、急ピッチ 琉球新報デジタル",
       "source": "琉球新報デジタル",
@@ -81,40 +103,18 @@
       "isLive": true
     },
     {
-      "id": "rss_68514316",
-      "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平",
-      "summary": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-26 19:29",
-      "sortKey": 1798280963,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_76707843",
+      "id": "rss_355113",
       "title": "【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待",
       "summary": "【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待 東洋経済オンライン",
       "source": "東洋経済オンライン",
-      "publishedAt": "2026-12-26 19:08",
-      "sortKey": 1798279686,
+      "publishedAt": "2026-12-26 19:00",
+      "sortKey": 1798279200,
       "category": "半導体・AI",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZTlMM2pBWUdEaU1VWHFtamhfNUVTcklrOFdoUUVBek0wQXF1dG9xREEyVWRVbGgxVkpQcElCUUJMb1VaU2xrZXRDY1l4SlRMRmpjZjVEYkRzMlhaTG9v?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_40811009",
-      "title": "【来週の注目材料】FOMC議事要旨と日銀「主な意見」、年末の薄商いでの急変動に警戒 -",
-      "summary": "【来週の注目材料】FOMC議事要旨と日銀「主な意見」、年末の薄商いでの急変動に警戒 - みんかぶ FX/為替",
-      "source": "みんかぶ FX/為替",
-      "publishedAt": "2026-12-26 17:00",
-      "sortKey": 1798272008,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HQUJ0a1Nid3VDZFVfci1zbm5Cc1NNYU5sS1F5TEhCTVN6Z3QwY0hINGlnRkUySmNidlhMYzRaclFwSThkRm04LQ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_83172784",
+      "id": "rss_80979797",
       "title": "画像 | 【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
       "summary": "画像 | 【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し 東洋経済オンライン",
       "source": "東洋経済オンライン",
@@ -125,14 +125,14 @@
       "isLive": true
     },
     {
-      "id": "rss_53290575",
-      "title": "米国株は上げ拡大、ハイテク銘柄の回復に勢い－ドル一時162円に迫る",
-      "summary": "米国株は上げ拡大、ハイテク銘柄の回復に勢い－ドル一時162円に迫る Bloomberg.com",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-25 00:30",
-      "sortKey": 1798126201,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uSl9sRDZHY1hPSmFqLXNNT3k2alFQajRUZWdBUngyeVRoci1UOEgwdUxQUkoyTkR5dFhlRnlTUklvN3JBLVc4QTdxeHo3Z3g3dS1FaTBkSFlob21UektqcGNIMi00YW1RWEpEczZTOTNRVExITVRV?oc=5",
+      "id": "rss_24331485",
+      "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平",
+      "summary": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 野村證券",
+      "source": "野村證券",
+      "publishedAt": "2026-12-25 17:00",
+      "sortKey": 1798185600,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
       "isLive": true
     }
   ]
