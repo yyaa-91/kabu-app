@@ -1,10 +1,87 @@
 {
-  "updatedAt": "2026-12-28 11:15",
+  "updatedAt": "2026-12-28 19:48",
   "liveCount": 15,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_84720380",
+      "id": "rss_70970959",
+      "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
+      "summary": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 野村證券",
+      "source": "野村證券",
+      "publishedAt": "2026-12-28 17:42",
+      "sortKey": 1798447374,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_55878999",
+      "title": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論",
+      "summary": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-28 17:17",
+      "sortKey": 1798445850,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BUDI2MFdBRk5raHZ6czgwemxxNHJpR05teVpweWtweFpMcWVmR2NpS3BHb0NPQkRKSEotTFRUVzZWSVhraDFfYUdHQVA0dkNLODM4c2RjRDA1UQ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_22036305",
+      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
+      "summary": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2026-12-28 17:17",
+      "sortKey": 1798445823,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_43172868",
+      "title": "日経平均は小幅続落、6万円割れ 手掛かり難で方向感出ず | ロイター",
+      "summary": "日経平均は小幅続落、6万円割れ 手掛かり難で方向感出ず | ロイター Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-28 16:17",
+      "sortKey": 1798442259,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHBZS3l0ekk3V20ya2J2aW1YdERST0liRHVLZzVwSGFvYzJUMVduMlg4VmJDWC1DcDJUb0M0Mm9MQ0l5aVlqeGx4UFU1anNvaFlwRzhYbXVQWmlvMlpqUXZZS2NNeFVIQTJTWHc5MWc1djYzQWZjUVVLMFhhTVVrZXliNTB5Zw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_8810703",
+      "title": "日経平均は小幅続落、6万円割れ 手掛かり難で一進一退",
+      "summary": "日経平均は小幅続落、6万円割れ 手掛かり難で一進一退 Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-28 15:54",
+      "sortKey": 1798440890,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd0E2dmkzRTAtMEZyNlQ0LTNRSlBpQUQ2LUpsdjlyak95U2xLeUhqM1phZllkZEltZHdHWkt2eTRKTWVLTVlEemFVdTJ6eElESnZ6Z19sTzBaNHdNTC1DTVRsTURvWVkwcHBmSmxEdEs0QUNzMTJrdC1xZ1o0U0xvTVJWU3R3dw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_85398638",
+      "title": "日経平均大引け 続落 297円安の5万9947円",
+      "summary": "日経平均大引け 続落 297円安の5万9947円 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-28 15:37",
+      "sortKey": 1798439853,
+      "category": "為替・輸出",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kSThWUzNjU3E1WU9KQWQ1Q2k1R21rMGlHa0ZLM2Rybm9BUGx5dlhZZ0ZObkZQOG9vdzF0YXlHQVREQk5zc0NsTXFuR3JvNElkQzNXb1pmdXU4YVU0QXh5SWJMSkV3OFh0ZUFtWA?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_6849260",
+      "title": "円安のリスクを警戒、利上げの継続求める声相次ぐ 日銀12月会合",
+      "summary": "円安のリスクを警戒、利上げの継続求める声相次ぐ 日銀12月会合 朝日新聞",
+      "source": "朝日新聞",
+      "publishedAt": "2026-12-28 12:34",
+      "sortKey": 1798428847,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwM1cwM2pmZjNrRTYxMWZiMTlwdURucl9HbzNxMTJsTXJ0WHVmbUt2ZGx3VnE1dXQtN2o0dmZOd0xGR3hONWVWZF9yZ1lMNEpnSFVsS3Rkek9taEVaRl9FQTN0aVdoeUE?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_67556999",
       "title": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見",
       "summary": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見 ニッキンONLINE",
       "source": "ニッキンONLINE",
@@ -15,7 +92,7 @@
       "isLive": true
     },
     {
-      "id": "rss_65369269",
+      "id": "rss_98274464",
       "title": "日銀利上げ継続に意欲「引き締めまで相当な距離」 12月会合で意見",
       "summary": "日銀利上げ継続に意欲「引き締めまで相当な距離」 12月会合で意見 日本経済新聞",
       "source": "日本経済新聞",
@@ -26,62 +103,7 @@
       "isLive": true
     },
     {
-      "id": "rss_36846286",
-      "title": "引き締め領域まで「相当な距離」、現在と同じ方針で利上げ継続を＝日銀12月会合意見",
-      "summary": "引き締め領域まで「相当な距離」、現在と同じ方針で利上げ継続を＝日銀12月会合意見 Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-28 10:01",
-      "sortKey": 1798419674,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUlWc1Q0MlBiWVNyVE1fd1Bod0tYVzNqSWR5T3lKd0laWTl5TlhXcmlWcmhVcFE1TG1UT1l1dGl5NUxiTnNMQ0lHZzN0UFdVbWhnNmhEVFBJeGVmNFYzc0JIZERPVVNyV2MwRGFWX0Q0b0J0aDRfWDI1d0F5R0w2YTN4SURrS3RidzJ4d1BVSnU?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_56444294",
-      "title": "日経平均は続落で寄り付く、模様眺めムード マイナススタートの後は一進一退に",
-      "summary": "日経平均は続落で寄り付く、模様眺めムード マイナススタートの後は一進一退に Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-28 09:26",
-      "sortKey": 1798417567,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmxzX1U2Zk5rRmRTLW1BRWZfeWRweDlKeUZKN18tVkNjNFRBaEk3WUVDVV8tWHJBNTJvd1BpOE00MmZtaDF0Z3VBZjFJMzNZV21feWl0U082U2RpcFV3RmhGZUVYNzFQMk9RYVU0VzRrSENJQmlnLU1EdWVpZkpuZVpnSzZjQQ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_52377378",
-      "title": "日経平均、続落で始まる 半導体に売り先行 一時6万円割れ",
-      "summary": "日経平均、続落で始まる 半導体に売り先行 一時6万円割れ 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-28 09:09",
-      "sortKey": 1798416589,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4dV9EVmx0S2lKcWN1Y0ppb09TZExvSTBRS1RIQTFCYml3R1IzQTRlSXNDTVM2RXBjajUzWXJIQV9MNUs3VjNQTUpjQUZsZWtnZDFaX0phdjJXeFBueXQ1cjVJTjRBV01XU1V6Vw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_42131075",
-      "title": "日経平均の今週の予想レンジは5万9500円-6万1500円",
-      "summary": "日経平均の今週の予想レンジは5万9500円-6万1500円 マネクリ",
-      "source": "マネクリ",
-      "publishedAt": "2026-12-28 08:55",
-      "sortKey": 1798415700,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PeHpjcmJ2TWp1VzB0eTFNWUF4TnN4LXljNm91ZndicE8xZUVZamNrWmZNNHYwcEF2NHRpdjM2bW1MbThNVE9ramJkYWRLRG5YMHphU9IBV0FVX3lxTE1mcXk0SkNQU1JYdEpid0xxQ0diOWpPUk13c2gtLW40bmpGWEtIN21vOXhNVXJTMVZrSk9hZ3ZGaWMxcndUb1VBNUJsS2NsRmR4UE9QN0t4aw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_7810057",
-      "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む）",
-      "summary": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "2026-12-28 08:29",
-      "sortKey": 1798414151,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_13796514",
+      "id": "rss_10482343",
       "title": "視る日経！ニュースNEXT▼2027年の日経平均は「未辛抱」？マーケットのプロが大胆予想",
       "summary": "視る日経！ニュースNEXT▼2027年の日経平均は「未辛抱」？マーケットのプロが大胆予想 www.tv-tokyo.co.jp",
       "source": "www.tv-tokyo.co.jp",
@@ -92,18 +114,7 @@
       "isLive": true
     },
     {
-      "id": "rss_51476175",
-      "title": "2027年末の日経平均予想「7万2,000円まで上昇」【2026年振り返りと2027年見通し】（窪田真之）",
-      "summary": "2027年末の日経平均予想「7万2,000円まで上昇」【2026年振り返りと2027年見通し】（窪田真之） トウシル",
-      "source": "トウシル",
-      "publishedAt": "2026-12-28 08:00",
-      "sortKey": 1798412400,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05dzhxN0pjd3RXQ3JrWENmMkkyVG4zNk5QWF85blAzdXlWRXFEMjJwQWlwSno5eWUwZlVJYWpaRFRNVkNKaTdJUmJLdVZLNnFIOTI4X1RfaDdKZw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_82855909",
+      "id": "rss_48187835",
       "title": "ドル円午前の為替予想、クリスマス休暇明け 日銀主な意見に注目 2026/12/28",
       "summary": "ドル円午前の為替予想、クリスマス休暇明け 日銀主な意見に注目 2026/12/28 外為どっとコム",
       "source": "外為どっとコム",
@@ -114,7 +125,7 @@
       "isLive": true
     },
     {
-      "id": "rss_16324128",
+      "id": "rss_68697193",
       "title": "画像 | 【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
       "summary": "画像 | 【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し 東洋経済オンライン",
       "source": "東洋経済オンライン",
@@ -122,17 +133,6 @@
       "sortKey": 1798375630,
       "category": "原油・地政学",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBibi1vLWFQZUZoaVBpZ2tRZ1MxcVdEdXJxU1NiMFVTUzJpTU1rYjlVQkpSdk90cm1zbmRlSTdIOGhqV0dGSHJKeFhVaEFrQk03SDJwUkxMRQ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_10255123",
-      "title": "【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待",
-      "summary": "【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待 東洋経済オンライン",
-      "source": "東洋経済オンライン",
-      "publishedAt": "2026-12-26 19:00",
-      "sortKey": 1798279200,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZTlMM2pBWUdEaU1VWHFtamhfNUVTcklrOFdoUUVBek0wQXF1dG9xREEyVWRVbGgxVkpQcElCUUJMb1VaU2xrZXRDY1l4SlRMRmpjZjVEYkRzMlhaTG9v?oc=5",
       "isLive": true
     }
   ]
