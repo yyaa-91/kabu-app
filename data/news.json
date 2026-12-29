@@ -1,10 +1,65 @@
 {
-  "updatedAt": "2026-12-29 13:18",
-  "liveCount": 15,
+  "updatedAt": "2026-12-29 19:23",
+  "liveCount": 14,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_9028376",
+      "id": "rss_72880369",
+      "title": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論",
+      "summary": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-29 18:21",
+      "sortKey": 1798536089,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BUDI2MFdBRk5raHZ6czgwemxxNHJpR05teVpweWtweFpMcWVmR2NpS3BHb0NPQkRKSEotTFRUVzZWSVhraDFfYUdHQVA0dkNLODM4c2RjRDA1UQ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_85646471",
+      "title": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える",
+      "summary": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える 재경일보",
+      "source": "재경일보",
+      "publishedAt": "2026-12-29 17:58",
+      "sortKey": 1798534688,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XZ1B6WE5qY2JfZmFOSkRjbkkyRUkzamJwVkZCaVNXRVFuS3RpWW9hS0o3THByN1c2Nmh0YzZwWGVYN3RVeFZkNm9KZlVxanA2SFhoWkwwMWxfYWtZcktmdm13Yw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_2741986",
+      "title": "iシェアーズ 日本株 化学 トップ 10 ETF （MSCI）[4831B26C]（運用会社 : ブラックロック）",
+      "summary": "iシェアーズ 日本株 化学 トップ 10 ETF （MSCI）[4831B26C]（運用会社 : ブラックロック） 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-29 16:30",
+      "sortKey": 1798529400,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhLTU5bmRpM284WV9GNGFwN0V2c19Qb1VWdkJNOU9rNXpEb0FPcmZXQWI0NVhaTHptY0ZkQmVVS2ZGVEM0b0FoeXFxU1Y5QzB4OVJjSHhsZGVKOXhhVVNOM09ROA?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_59382561",
+      "title": "日経平均は3日ぶりに反発、実質新年相場入りで需給改善の指摘も | ロイター",
+      "summary": "日経平均は3日ぶりに反発、実質新年相場入りで需給改善の指摘も | ロイター Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-29 16:11",
+      "sortKey": 1798528278,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ1FrY3NRYUpJeUk2XzJOZGJyQ3NpVXdVVU94cm03RVNwWnZwOWt4TEdVWWEybU54bzVvT19XSjE4X3VyWnMyTlBhSkZiS3QzNGY3azdia0FZbUl2MWgyQlFiQ0NoZTU4dm1SeVJnUWR3OWJIMXJONWZhZU9STGtxYnJ2WFVyUQ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_99935933",
+      "title": "日銀は「3ヵ月に1度・0.25%」を崩さない！ 12月会合と日銀総裁会見から読む来年の金利シナリオ",
+      "summary": "日銀は「3ヵ月に1度・0.25%」を崩さない！ 12月会合と日銀総裁会見から読む来年の金利シナリオ 健美家",
+      "source": "健美家",
+      "publishedAt": "2026-12-29 15:09",
+      "sortKey": 1798524599,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fYVdvVXpOWENtd2xjUjFUdWk0VU1VR0ZFT3lsd2NXZzZ5QzQtT19Qc0RkNnk4SEkzdTg0UXIydkNoOVZJa3FYTHVCcmVpeldaa0o2ZkplQktxS2ZrYmRsQ1ZkRnFlUGx0aXhZ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_66118998",
       "title": "2027年の日経平均 著名テクニカルアナリスト3氏、見通し分かれる",
       "summary": "2027年の日経平均 著名テクニカルアナリスト3氏、見通し分かれる 日本経済新聞",
       "source": "日本経済新聞",
@@ -15,18 +70,7 @@
       "isLive": true
     },
     {
-      "id": "rss_66347232",
-      "title": "日経平均株価の指数情報・推移",
-      "summary": "日経平均株価の指数情報・推移 Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "2026-12-29 11:55",
-      "sortKey": 1798512950,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_79140352",
+      "id": "rss_61498243",
       "title": "東証前引け 日経平均は反発 米キューバ攻撃も半導体に買い",
       "summary": "東証前引け 日経平均は反発 米キューバ攻撃も半導体に買い 日本経済新聞",
       "source": "日本経済新聞",
@@ -37,29 +81,7 @@
       "isLive": true
     },
     {
-      "id": "rss_1710205",
-      "title": "日経平均午前616円高、キューバ攻撃に動じず 年末の危ういリスクオン",
-      "summary": "日経平均午前616円高、キューバ攻撃に動じず 年末の危ういリスクオン 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-29 11:43",
-      "sortKey": 1798512227,
-      "category": "為替・輸出",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyUS1QTllfLTRLSXp1VWdkM3hFNzhVWE41VEIzOW12VWE0QzNYTjZxZVRDNjIzVmFQeTRGMjhRblhIaVF5eWt1QlI1LWpwemVueC1Ha29UMEY0SkpMWjRiaXRXMmppVWJtRnBiRg?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_75165393",
-      "title": "東証10時 日経平均は堅調 韓国株高も支え",
-      "summary": "東証10時 日経平均は堅調 韓国株高も支え 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-29 10:11",
-      "sortKey": 1798506698,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODdqWHd3QnVqd2N1RF90X2tVRFlrS1o3bzRCaVBibGs0UnhaanBQTzN2cHNQUG1ORzZKWXZXY2IxYzdBLTNfRGc1YzJINDRfRzZfLVlKZlVYWHNnVjNxYWxaMWxCc0dTNWZxTw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_80183527",
+      "id": "rss_84715294",
       "title": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落",
       "summary": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落 재경일보",
       "source": "재경일보",
@@ -70,29 +92,7 @@
       "isLive": true
     },
     {
-      "id": "rss_70963489",
-      "title": "FX/為替「ドル/円今日の見通し｜40年ぶり高値まで1円あまりに接近」 外為どっとコム トゥデイ 2026年12月29日号",
-      "summary": "FX/為替「ドル/円今日の見通し｜40年ぶり高値まで1円あまりに接近」 外為どっとコム トゥデイ 2026年12月29日号 外為どっとコム",
-      "source": "外為どっとコム",
-      "publishedAt": "2026-12-29 08:16",
-      "sortKey": 1798499760,
-      "category": "為替・輸出",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wUjVCeFhCbzlQTlBxajIzOEJ3Nkh4b3NtWk96UkdaRXRmR1JiS01jMXk4VjVsMHRhaUJic18yTVVhbEhpbDNhOXFkZHVwZ2xwSEpKZlM4bjVRdDRmUXpYX0VOcw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_20290697",
-      "title": "修正：ドル円、１６２．６５円付近 日銀の「主な意見」は利上げ継続を支持する内容＝ＮＹ為替 -",
-      "summary": "修正：ドル円、１６２．６５円付近 日銀の「主な意見」は利上げ継続を支持する内容＝ＮＹ為替 - みんかぶ FX/為替",
-      "source": "みんかぶ FX/為替",
-      "publishedAt": "2026-12-29 05:08",
-      "sortKey": 1798488491,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iTGE1TEE2LWN3bzA5SG16dkhNY0t6eDBoYXBKSFQtWVFVNzdhMHNyQVNkRUJWa1pUYnlLWmxDU0dpQkxaSEdhXw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_17345987",
+      "id": "rss_39755729",
       "title": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由 | 渡辺努 物価の教室",
       "summary": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由 | 渡辺努 物価の教室 ダイヤモンド・オンライン",
       "source": "ダイヤモンド・オンライン",
@@ -103,7 +103,7 @@
       "isLive": true
     },
     {
-      "id": "rss_10099324",
+      "id": "rss_11601717",
       "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
       "summary": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 野村證券",
       "source": "野村證券",
@@ -114,7 +114,7 @@
       "isLive": true
     },
     {
-      "id": "rss_14259674",
+      "id": "rss_82194059",
       "title": "日銀利上げ、「2%到達は9月」予想が中心 QUICK12月調査",
       "summary": "日銀利上げ、「2%到達は9月」予想が中心 QUICK12月調査 日本経済新聞",
       "source": "日本経済新聞",
@@ -125,14 +125,14 @@
       "isLive": true
     },
     {
-      "id": "rss_24318546",
-      "title": "視る日経！ニュースNEXT▼2027年の日経平均は「未辛抱」？マーケットのプロが大胆予想",
-      "summary": "視る日経！ニュースNEXT▼2027年の日経平均は「未辛抱」？マーケットのプロが大胆予想 www.tv-tokyo.co.jp",
-      "source": "www.tv-tokyo.co.jp",
-      "publishedAt": "2026-12-28 08:15",
-      "sortKey": 1798413342,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUnMwcHlPV000YXYtZmc2NFZ2Tkx0cUhlV1BsQUtBc1RpVk1jLWJLSFNIWXJiMjVqLXo0N1RmOXJkejlaZXpZOE1SZXdBc0MtUTY2cDdrTFdtLVY0UFROa0xvQjNrbl9FSVVzOUh0WTgtNXphRVNFVWp5bUk4bzdWNEwtNmdGRmEwamxOT0I3TEtqdw?oc=5",
+      "id": "rss_44326678",
+      "title": "引き締め領域まで「相当な距離」、現在と同じ方針で利上げ継続を＝日銀12月会合意見 | ロイター",
+      "summary": "引き締め領域まで「相当な距離」、現在と同じ方針で利上げ継続を＝日銀12月会合意見 | ロイター Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-28 10:47",
+      "sortKey": 1798422445,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUlWc1Q0MlBiWVNyVE1fd1Bod0tYVzNqSWR5T3lKd0laWTl5TlhXcmlWcmhVcFE1TG1UT1l1dGl5NUxiTnNMQ0lHZzN0UFdVbWhnNmhEVFBJeGVmNFYzc0JIZERPVVNyV2MwRGFWX0Q0b0J0aDRfWDI1d0F5R0w2YTN4SURrS3RidzJ4d1BVSnU?oc=5",
       "isLive": true
     }
   ]
