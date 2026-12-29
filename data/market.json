@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 02:28",
+  "updatedAt": "2026-12-29 13:18",
   "liveCount": 4,
   "mode": "live",
   "indicators": [
@@ -8,22 +8,12 @@
       "name": "日経平均株価",
       "subName": "東証プライム225銘柄",
       "unit": "円",
-      "value": "60,245.04",
-      "rawPrice": 60245.04,
-      "change": "-370.35 (-0.61%)",
-      "direction": "down",
+      "value": "60,490.59",
+      "rawPrice": 60490.59,
+      "change": "+543.32 (+0.91%)",
+      "direction": "up",
       "source": "Yahoo Finance（自動更新）",
       "history": [
-        {
-          "date": "12/18",
-          "value": 60482.35,
-          "diff": 716.39
-        },
-        {
-          "date": "12/21",
-          "value": 61438.76,
-          "diff": 956.41
-        },
         {
           "date": "12/22",
           "value": 61013.6,
@@ -43,6 +33,16 @@
           "date": "12/25",
           "value": 60245.04,
           "diff": -370.35
+        },
+        {
+          "date": "12/28",
+          "value": 59947.27,
+          "diff": -297.77
+        },
+        {
+          "date": "12/29",
+          "value": 60490.59,
+          "diff": 543.32
         }
       ]
     },
@@ -51,17 +51,12 @@
       "name": "USD/JPY（ドル円）",
       "subName": "為替レート",
       "unit": "円",
-      "value": "162.66",
-      "rawPrice": 162.66,
-      "change": "+0.85 (+0.53%)",
+      "value": "162.65",
+      "rawPrice": 162.65,
+      "change": "+0.74 (+0.46%)",
       "direction": "up",
       "source": "Yahoo Finance（自動更新）",
       "history": [
-        {
-          "date": "12/18",
-          "value": 161.5,
-          "diff": -0.64
-        },
         {
           "date": "12/21",
           "value": 161.69,
@@ -83,9 +78,14 @@
           "diff": 0.2
         },
         {
+          "date": "12/28",
+          "value": 161.91,
+          "diff": 0.1
+        },
+        {
           "date": "12/29",
-          "value": 162.66,
-          "diff": 0.85
+          "value": 162.65,
+          "diff": 0.74
         }
       ]
     },
@@ -94,10 +94,10 @@
       "name": "米10年債利回り",
       "subName": "米国長期金利",
       "unit": "%",
-      "value": "5.03",
-      "rawPrice": 5.03,
-      "change": "0.00",
-      "direction": "flat",
+      "value": "5.04",
+      "rawPrice": 5.04,
+      "change": "+0.01",
+      "direction": "up",
       "source": "Yahoo Finance（自動更新）",
       "history": [
         {
@@ -127,8 +127,8 @@
         },
         {
           "date": "12/28",
-          "value": 5.03,
-          "diff": 0.0
+          "value": 5.04,
+          "diff": 0.01
         }
       ]
     },
@@ -137,10 +137,10 @@
       "name": "SOX指数（半導体）",
       "subName": "米フィラデルフィア半導体",
       "unit": "pt",
-      "value": "9,669.80",
-      "rawPrice": 9669.8,
-      "change": "-73.45 (-0.75%)",
-      "direction": "down",
+      "value": "9,825.07",
+      "rawPrice": 9825.07,
+      "change": "+81.82 (+0.84%)",
+      "direction": "up",
       "source": "Yahoo Finance（自動更新）",
       "history": [
         {
@@ -170,8 +170,8 @@
         },
         {
           "date": "12/28",
-          "value": 9669.8,
-          "diff": -73.45
+          "value": 9825.07,
+          "diff": 81.82
         }
       ]
     }
