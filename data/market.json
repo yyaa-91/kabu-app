@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 11:51",
+  "updatedAt": "2026-12-30 19:15",
   "liveCount": 4,
   "mode": "live",
   "indicators": [
@@ -8,9 +8,9 @@
       "name": "日経平均株価",
       "subName": "東証プライム225銘柄",
       "unit": "円",
-      "value": "60,985.36",
-      "rawPrice": 60985.36,
-      "change": "+229.55 (+0.38%)",
+      "value": "61,060.46",
+      "rawPrice": 61060.46,
+      "change": "+304.65 (+0.50%)",
       "direction": "up",
       "source": "Yahoo Finance（自動更新）",
       "history": [
@@ -41,8 +41,8 @@
         },
         {
           "date": "12/30",
-          "value": 60985.36,
-          "diff": 229.55
+          "value": 61060.46,
+          "diff": 304.65
         }
       ]
     },
@@ -51,10 +51,10 @@
       "name": "USD/JPY（ドル円）",
       "subName": "為替レート",
       "unit": "円",
-      "value": "162.77",
-      "rawPrice": 162.77,
-      "change": "+0.19 (+0.12%)",
-      "direction": "up",
+      "value": "162.46",
+      "rawPrice": 162.46,
+      "change": "-0.12 (-0.07%)",
+      "direction": "down",
       "source": "Yahoo Finance（自動更新）",
       "history": [
         {
@@ -84,8 +84,8 @@
         },
         {
           "date": "12/30",
-          "value": 162.77,
-          "diff": 0.19
+          "value": 162.46,
+          "diff": -0.12
         }
       ]
     },
