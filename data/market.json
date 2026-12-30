@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 19:15",
+  "updatedAt": "2026-12-30 23:52",
   "liveCount": 4,
   "mode": "live",
   "indicators": [
@@ -51,9 +51,9 @@
       "name": "USD/JPY（ドル円）",
       "subName": "為替レート",
       "unit": "円",
-      "value": "162.46",
-      "rawPrice": 162.46,
-      "change": "-0.12 (-0.07%)",
+      "value": "162.31",
+      "rawPrice": 162.31,
+      "change": "-0.27 (-0.17%)",
       "direction": "down",
       "source": "Yahoo Finance（自動更新）",
       "history": [
@@ -84,8 +84,8 @@
         },
         {
           "date": "12/30",
-          "value": 162.46,
-          "diff": -0.12
+          "value": 162.31,
+          "diff": -0.27
         }
       ]
     },
@@ -96,15 +96,10 @@
       "unit": "%",
       "value": "5.06",
       "rawPrice": 5.06,
-      "change": "+0.02",
-      "direction": "up",
+      "change": "0.00",
+      "direction": "flat",
       "source": "Yahoo Finance（自動更新）",
       "history": [
-        {
-          "date": "12/21",
-          "value": 5.01,
-          "diff": 0.03
-        },
         {
           "date": "12/22",
           "value": 5.01,
@@ -129,6 +124,11 @@
           "date": "12/29",
           "value": 5.06,
           "diff": 0.02
+        },
+        {
+          "date": "12/30",
+          "value": 5.06,
+          "diff": 0.0
         }
       ]
     },
@@ -137,17 +137,12 @@
       "name": "SOX指数（半導体）",
       "subName": "米フィラデルフィア半導体",
       "unit": "pt",
-      "value": "9,634.80",
-      "rawPrice": 9634.8,
-      "change": "-190.27 (-1.94%)",
+      "value": "9,634.62",
+      "rawPrice": 9634.62,
+      "change": "-0.18 (-0.00%)",
       "direction": "down",
       "source": "Yahoo Finance（自動更新）",
       "history": [
-        {
-          "date": "12/21",
-          "value": 10125.62,
-          "diff": -68.79
-        },
         {
           "date": "12/22",
           "value": 9662.64,
@@ -172,6 +167,11 @@
           "date": "12/29",
           "value": 9634.8,
           "diff": -190.27
+        },
+        {
+          "date": "12/30",
+          "value": 9634.62,
+          "diff": -0.18
         }
       ]
     }

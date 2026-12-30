@@ -1,43 +1,32 @@
 {
-  "updatedAt": "2026-12-30 19:15",
+  "updatedAt": "2026-12-30 23:52",
   "liveCount": 15,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_19111663",
-      "title": "大手5行、住宅ローン変動金利据え置き 一部は4月に大幅引き上げも",
-      "summary": "大手5行、住宅ローン変動金利据え置き 一部は4月に大幅引き上げも 朝日新聞",
+      "id": "rss_14157187",
+      "title": "日銀利上げ１年に３度は37年ぶり",
+      "summary": "日銀利上げ１年に３度は37年ぶり 朝日新聞",
       "source": "朝日新聞",
-      "publishedAt": "2026-12-30 18:14",
-      "sortKey": 1798622055,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iUTJuVVp0WExBNUxKSm1ZZ0ZEQWVURUN6WVc4bURaNEN4MVJMem9pU3U0SWliV2VvYndUVXBzLU0tQ1c0Ujdsa0hRYlNKVTBDNkVQb2lYYTluSVlQM1QwN3cycnB3WUE?oc=5",
+      "publishedAt": "2026-12-30 21:30",
+      "sortKey": 1798633800,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ZEFPaVdicnVTZVFKT2tuZlVsVVJRd0ZSR1FGLVdtRXJRNjI0WEwzWkJzWWN3S0ZWYWhQcW1EOHhZdjBJU2JIZDNNYVZSS2pic3V4Qk9B?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_15176228",
-      "title": "26年の日経平均上げ幅は最大、高市首相「ロケットスタートで経済引っ張る」",
-      "summary": "26年の日経平均上げ幅は最大、高市首相「ロケットスタートで経済引っ張る」 Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-30 17:46",
-      "sortKey": 1798620370,
+      "id": "rss_79993507",
+      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
+      "summary": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2026-12-30 20:35",
+      "sortKey": 1798630556,
       "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT2M4UnpYZEJtcVVKSTBXS3pZTUJXcngzZTBCcXQycUt1VVJURHNqcXA2SG9xbGZ3TlRWTWZVM000bDJhZTZLc0dTWWUyZjdBNENFRUJLdGcxcXd3dDBpQzFEczNrVDZZeDdZckx6bmYyWEtIWGFYdEVmdXBBdlFPSUhBX0tQQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_36902733",
-      "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円",
-      "summary": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-30 17:24",
-      "sortKey": 1798619078,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_4426082",
+      "id": "rss_61442866",
       "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
       "summary": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 野村證券",
       "source": "野村證券",
@@ -48,7 +37,18 @@
       "isLive": true
     },
     {
-      "id": "rss_4755093",
+      "id": "rss_9840855",
+      "title": "12月の日経平均、989円高 3カ月ぶり上昇",
+      "summary": "12月の日経平均、989円高 3カ月ぶり上昇 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-30 17:13",
+      "sortKey": 1798618389,
+      "category": "為替・輸出",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NMjFOSmY5eGlyNmJJTlBNaU13TDNZOWNFOXZjQzBlN2ZyNjA5aWpXcVRHcW5aN3A1dFBnVW91VkNyM3pPbTN1WUVyQlEzRTdHSzc0NWhyV21SemZqaVp0OGxOU004MEtuOWNuVw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_28310782",
       "title": "東証で大納会、日経平均年末終値は6万1060円 1年で1万円超上昇",
       "summary": "東証で大納会、日経平均年末終値は6万1060円 1年で1万円超上昇 ニッキンONLINE",
       "source": "ニッキンONLINE",
@@ -59,7 +59,7 @@
       "isLive": true
     },
     {
-      "id": "rss_42688693",
+      "id": "rss_59227233",
       "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大",
       "summary": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 朝日新聞",
       "source": "朝日新聞",
@@ -70,18 +70,7 @@
       "isLive": true
     },
     {
-      "id": "rss_74919453",
-      "title": "2027年の円金利見通し 政策金利1.75％で利上げ終了なら、秋の長期金利は2％台前半に 野村證券・宍戸知暁",
-      "summary": "2027年の円金利見通し 政策金利1.75％で利上げ終了なら、秋の長期金利は2％台前半に 野村證券・宍戸知暁 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-30 12:52",
-      "sortKey": 1798602773,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UakRVMEtHZERUMTYyZkZIaEthXzRuZGpZME1OWGhOMDhQNmJtTExueUk3UnM5ZV9LdUIzTW90WXRDVVp0dzRlS0syM2wwY1FJZ3lHQml3cks2Y1RLR0JR?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_84676042",
+      "id": "rss_14024019",
       "title": "東証大納会、日経平均は6万円台で年内を締め AI相場の1年、最高値更新へ",
       "summary": "東証大納会、日経平均は6万円台で年内を締め AI相場の1年、最高値更新へ BigGo ファイナンス",
       "source": "BigGo ファイナンス",
@@ -92,7 +81,7 @@
       "isLive": true
     },
     {
-      "id": "rss_82706274",
+      "id": "rss_457904",
       "title": "【中継】東証「大納会」ことし1年の株価は AIめぐる期待と不安が交錯",
       "summary": "【中継】東証「大納会」ことし1年の株価は AIめぐる期待と不安が交錯 ライブドアニュース",
       "source": "ライブドアニュース",
@@ -103,7 +92,7 @@
       "isLive": true
     },
     {
-      "id": "rss_93513642",
+      "id": "rss_45428806",
       "title": "日経平均株価急落の陰で高値更新した「読売３３３」 TOPIXとも異なる等ウエイト指数の特徴を解説 NFRC・久保田康允 野村CIO・宮嵜浩 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
       "summary": "日経平均株価急落の陰で高値更新した「読売３３３」 TOPIXとも異なる等ウエイト指数の特徴を解説 NFRC・久保田康允 野村CIO・宮嵜浩 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ 野村證券",
       "source": "野村證券",
@@ -114,7 +103,7 @@
       "isLive": true
     },
     {
-      "id": "rss_86051319",
+      "id": "rss_91471904",
       "title": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く",
       "summary": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く 日本経済新聞",
       "source": "日本経済新聞",
@@ -125,7 +114,7 @@
       "isLive": true
     },
     {
-      "id": "rss_59529533",
+      "id": "rss_16441805",
       "title": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える",
       "summary": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える 재경일보",
       "source": "재경일보",
@@ -133,6 +122,17 @@
       "sortKey": 1798534688,
       "category": "日経・相場",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XZ1B6WE5qY2JfZmFOSkRjbkkyRUkzamJwVkZCaVNXRVFuS3RpWW9hS0o3THByN1c2Nmh0YzZwWGVYN3RVeFZkNm9KZlVxanA2SFhoWkwwMWxfYWtZcktmdm13Yw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_42029522",
+      "title": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落",
+      "summary": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落 재경일보",
+      "source": "재경일보",
+      "publishedAt": "2026-12-29 08:40",
+      "sortKey": 1798501200,
+      "category": "半導体・AI",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNlBtVXhLWjhoU3U0Zm9FUXg3cXZWdjMtam01XzJkVm1uT01lZHdtWnRkR3Z6OHVubTlVLXgyLVIwaVFNcFVKdnRPM21Cb1RaMzJTRExQNG9zUjhZQ283LWhKdw?oc=5",
       "isLive": true
     }
   ]
