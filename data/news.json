@@ -1,10 +1,87 @@
 {
-  "updatedAt": "2026-12-30 00:36",
-  "liveCount": 14,
+  "updatedAt": "2026-12-30 11:52",
+  "liveCount": 10,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_61277706",
+      "id": "rss_46527560",
+      "title": "東証10時 日経平均、上げに転じる 一時300円高 出遅れ物色支え",
+      "summary": "東証10時 日経平均、上げに転じる 一時300円高 出遅れ物色支え 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-30 10:14",
+      "sortKey": 1798593242,
+      "category": "為替・輸出",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KOWZrc1RrVVRkbmpWSm5BX09GMlEwc19YWFg1RHNrS3VSTkJSSHJPZTRSTG9XZEI4bGcySjlhMTlfZ3Fsa2lBdkxMU1hYOHpNdEU2NEtrMkxNbzMzYVdjUmZMS3pNeGFMWGRHUw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_63633199",
+      "title": "日経平均株価の指数情報・推移",
+      "summary": "日経平均株価の指数情報・推移 Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2026-12-30 09:00",
+      "sortKey": 1798588805,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_96367642",
+      "title": "展望2027：増益基調が日本株を下支え、ピークは前半か後半か 日経7万6000円予想も",
+      "summary": "展望2027：増益基調が日本株を下支え、ピークは前半か後半か 日経7万6000円予想も Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-30 08:48",
+      "sortKey": 1798588121,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd1RJU180aTlwNUlibnVWUTEtN3dVZzR4T1g0cjRMREgzb0hJWDRrZzU4VVZiNnJCeVdSTW1jSUZJSl8xWGpZSjVoUFFNSDNpNnpRRHpvSmgtOThDdWZUeWdjbUJFZko0MWE4MGoxWjl5eFV2cGJBSGpveThJSnRZMTdLQlJXdw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_22870540",
+      "title": "迎春2027年 年間経済・投資カレンダー｜FOMCの政策決定は年7回に減少、日銀・米雇用統計・CPIの日程一覧 2026年12月30日",
+      "summary": "迎春2027年 年間経済・投資カレンダー｜FOMCの政策決定は年7回に減少、日銀・米雇用統計・CPIの日程一覧 2026年12月30日 外為どっとコム",
+      "source": "外為どっとコム",
+      "publishedAt": "2026-12-30 08:32",
+      "sortKey": 1798587138,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1peFJKZEJOcWpIaE8zd2NQSG5hbFFrWTY4WG1BUjVLQUtMSkRXa1pIbUJ0bWxOcXA5cndUakV5dTJudjZ1X2xvbU4ySC1KUkEwbzh2Q1JVR3VfRFg1UW92V1pOUQ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_51363859",
+      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
+      "summary": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2026-12-30 08:30",
+      "sortKey": 1798587000,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_93878775",
+      "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場）",
+      "summary": "日経平均株価、米半導体株安が重荷に（先読み株式相場） 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-30 08:09",
+      "sortKey": 1798585792,
+      "category": "半導体・AI",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_8519750",
+      "title": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く",
+      "summary": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-30 05:00",
+      "sortKey": 1798574400,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGRJSnpCQlBwQWtRX29LdWRyWWhwVXVsalpwSjFpV0tpckpmSER3Z2tIMkZTNE1ZREd3SU8zUVczUW9SbjlqYVF6OVpCU0M0endHMEZ3Z1JwQVZrWF85RE1fMzNOU3V6WTBVeUhMMWZUOFBkTW1qYzREOXBoQkRHenNsbG1URmo5bkMyN0VrQU1oQkZ2RldmUm9BSjVMLWVVWWpr?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_26096595",
       "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
       "summary": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 野村證券",
       "source": "野村證券",
@@ -15,106 +92,18 @@
       "isLive": true
     },
     {
-      "id": "rss_30600882",
-      "title": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論",
-      "summary": "どうなる2027年の日本株 強気派と弱気派が相場を徹底討論 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-29 22:19",
-      "sortKey": 1798550394,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BUDI2MFdBRk5raHZ6czgwemxxNHJpR05teVpweWtweFpMcWVmR2NpS3BHb0NPQkRKSEotTFRUVzZWSVhraDFfYUdHQVA0dkNLODM4c2RjRDA1UQ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_38519964",
-      "title": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える",
-      "summary": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える 재경일보",
-      "source": "재경일보",
-      "publishedAt": "2026-12-29 17:58",
-      "sortKey": 1798534688,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XZ1B6WE5qY2JfZmFOSkRjbkkyRUkzamJwVkZCaVNXRVFuS3RpWW9hS0o3THByN1c2Nmh0YzZwWGVYN3RVeFZkNm9KZlVxanA2SFhoWkwwMWxfYWtZcktmdm13Yw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_48167172",
-      "title": "【日本株】「優れた企業を合理的な価格で買う」― バフェット流の日本株成長バリュー戦略",
-      "summary": "【日本株】「優れた企業を合理的な価格で買う」― バフェット流の日本株成長バリュー戦略 マネクリ",
-      "source": "マネクリ",
-      "publishedAt": "2026-12-29 17:10",
-      "sortKey": 1798531800,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OdnJPdDJpX3Z5ZVRqeVVidFdKQ1N3Q3hIaEtXR0c3SFkwRGcyS0ZSMWNuR1FnOGphRXhJOXdwT2FQa2gtM3phTjAycUlNZHRvVHYzX9IBV0FVX3lxTE1LVm5TbklJajZaeDZXakFIZHJSdTEwZ0ZFRG5hQ0p3ZmxIX0tqTm41ZXgyd1ZWVDJaWU5nZTJnajVTNmF2RFpiSnBuM0F4LWdHMk9NdkJLNA?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_90517822",
-      "title": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け",
-      "summary": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け マネクリ",
-      "source": "マネクリ",
-      "publishedAt": "2026-12-29 16:19",
-      "sortKey": 1798528740,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQ1NwYTBUX3RzZ3FITjhRdWwyeF85OEVPR29YM2hFUHp6ZWdfNGlybk5QTTZ2My1FWUdvQzBEUFJ4OTdRS0pDdHpJcENMY2J5eERWZdIBV0FVX3lxTE9mYVVvQVQxcUhWNno5VGNvRlNGempQZHRoQTM4NmFQMmlaUnc0ckRMeHVGeDF5OXRIQ0J0VEVYa3hyTkExeGxvOFlsMW9FVXF6Tmk3QmplOA?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_92334147",
-      "title": "日経平均は3日ぶりに反発、実質新年相場入りで需給改善の指摘も | ロイター",
-      "summary": "日経平均は3日ぶりに反発、実質新年相場入りで需給改善の指摘も | ロイター Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-29 16:11",
-      "sortKey": 1798528278,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ1FrY3NRYUpJeUk2XzJOZGJyQ3NpVXdVVU94cm03RVNwWnZwOWt4TEdVWWEybU54bzVvT19XSjE4X3VyWnMyTlBhSkZiS3QzNGY3azdia0FZbUl2MWgyQlFiQ0NoZTU4dm1SeVJnUWR3OWJIMXJONWZhZU9STGtxYnJ2WFVyUQ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_40404800",
-      "title": "東証大引け 日経平均は3日ぶり反発 米キューバ攻撃も先物買い",
-      "summary": "東証大引け 日経平均は3日ぶり反発 米キューバ攻撃も先物買い 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-29 15:54",
-      "sortKey": 1798527296,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VQU15ZmZ2emVyVGdwUEx1dWltaXVQN2NiT2hmNU9KdFQ5U1pzdjhJYUY2cWFjWkZXOENHTVZsZlEwdlBFYllhamRjTks4aDhONHFiODJQNHZrcGJfTFBrakxweDk3VEZ6aVBYNQ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_47133679",
-      "title": "日銀利上げ岡山県経済への影響は 商科大・田中学部長に聞く",
-      "summary": "日銀利上げ岡山県経済への影響は 商科大・田中学部長に聞く 山陽新聞",
-      "source": "山陽新聞",
-      "publishedAt": "2026-12-29 11:41",
-      "sortKey": 1798512087,
+      "id": "rss_54207268",
+      "title": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見",
+      "summary": "日銀、利上げ見送り「リスク大きい」 円安進行で物価上振れ警戒 12月会合意見 ニッキンONLINE",
+      "source": "ニッキンONLINE",
+      "publishedAt": "2026-12-28 10:54",
+      "sortKey": 1798422840,
       "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iMVBGRktpU1FzcUxEU09NMHJiRjY3LU5jOGZRcHpMa3EwU2MtWllEbVhRNTU0WDZVdGhWZTdGTHYybzliSnE3a2FweGRQZEZ5M1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyVTFwM1BWNFJvNkdoemZQMDNhQTVjNlpPSFctZXd2NEpWQmpQb3d3RjlDZEQ4VHNYR1pmWVhOcXBSUjJBRkxpRDhKU0V3M1c4dVhUNVJ3?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_727696",
-      "title": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落",
-      "summary": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落 재경일보",
-      "source": "재경일보",
-      "publishedAt": "2026-12-29 08:40",
-      "sortKey": 1798501200,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNlBtVXhLWjhoU3U0Zm9FUXg3cXZWdjMtam01XzJkVm1uT01lZHdtWnRkR3Z6OHVubTlVLXgyLVIwaVFNcFVKdnRPM21Cb1RaMzJTRExQNG9zUjhZQ283LWhKdw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_85400793",
-      "title": "円安のリスクを警戒、利上げの継続求める声相次ぐ 日銀12月会合",
-      "summary": "円安のリスクを警戒、利上げの継続求める声相次ぐ 日銀12月会合 朝日新聞",
-      "source": "朝日新聞",
-      "publishedAt": "2026-12-28 12:34",
-      "sortKey": 1798428847,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwM1cwM2pmZjNrRTYxMWZiMTlwdURucl9HbzNxMTJsTXJ0WHVmbUt2ZGx3VnE1dXQtN2o0dmZOd0xGR3hONWVWZF9yZ1lMNEpnSFVsS3Rkek9taEVaRl9FQTN0aVdoeUE?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_47682612",
+      "id": "rss_7369098",
       "title": "引き締め領域まで「相当な距離」、現在と同じ方針で利上げ継続を＝日銀12月会合意見 | ロイター",
       "summary": "引き締め領域まで「相当な距離」、現在と同じ方針で利上げ継続を＝日銀12月会合意見 | ロイター Reuters",
       "source": "Reuters",
@@ -122,17 +111,6 @@
       "sortKey": 1798422445,
       "category": "日銀・FOMC",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUlWc1Q0MlBiWVNyVE1fd1Bod0tYVzNqSWR5T3lKd0laWTl5TlhXcmlWcmhVcFE1TG1UT1l1dGl5NUxiTnNMQ0lHZzN0UFdVbWhnNmhEVFBJeGVmNFYzc0JIZERPVVNyV2MwRGFWX0Q0b0J0aDRfWDI1d0F5R0w2YTN4SURrS3RidzJ4d1BVSnU?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_21330722",
-      "title": "日銀利上げ継続に意欲「引き締めまで相当な距離」 12月会合で意見",
-      "summary": "日銀利上げ継続に意欲「引き締めまで相当な距離」 12月会合で意見 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-28 10:40",
-      "sortKey": 1798422026,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaUFjNmlfWGN6dlVJVk04bUVsb3Y0c25oRGVDc3lva0VIU0VvNGl6Q3V5LVVFTWFmQlpEWkZxWC1EMkFCUUJBREk0b2pENVhJZGFTTlZBaEU4RC1KbzUtVVRWeVVmRFQwNENZXw?oc=5",
       "isLive": true
     }
   ]
