@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 19:08",
+  "updatedAt": "2027-01-01 00:03",
   "liveCount": 4,
   "mode": "live",
   "indicators": [
@@ -51,10 +51,10 @@
       "name": "USD/JPY（ドル円）",
       "subName": "為替レート",
       "unit": "円",
-      "value": "162.55",
-      "rawPrice": 162.55,
-      "change": "-0.19 (-0.12%)",
-      "direction": "down",
+      "value": "162.76",
+      "rawPrice": 162.76,
+      "change": "+0.02 (+0.01%)",
+      "direction": "up",
       "source": "Yahoo Finance（自動更新）",
       "history": [
         {
@@ -84,8 +84,8 @@
         },
         {
           "date": "12/31",
-          "value": 162.55,
-          "diff": -0.19
+          "value": 162.76,
+          "diff": 0.02
         }
       ]
     },
@@ -94,17 +94,12 @@
       "name": "米10年債利回り",
       "subName": "米国長期金利",
       "unit": "%",
-      "value": "5.06",
-      "rawPrice": 5.06,
-      "change": "0.00",
-      "direction": "flat",
+      "value": "5.18",
+      "rawPrice": 5.18,
+      "change": "+0.12",
+      "direction": "up",
       "source": "Yahoo Finance（自動更新）",
       "history": [
-        {
-          "date": "12/22",
-          "value": 5.01,
-          "diff": 0.0
-        },
         {
           "date": "12/23",
           "value": 5.03,
@@ -129,6 +124,11 @@
           "date": "12/30",
           "value": 5.06,
           "diff": 0.0
+        },
+        {
+          "date": "12/31",
+          "value": 5.18,
+          "diff": 0.12
         }
       ]
     },
@@ -137,17 +137,12 @@
       "name": "SOX指数（半導体）",
       "subName": "米フィラデルフィア半導体",
       "unit": "pt",
-      "value": "9,491.35",
-      "rawPrice": 9491.35,
-      "change": "-143.45 (-1.49%)",
+      "value": "9,425.26",
+      "rawPrice": 9425.26,
+      "change": "-66.09 (-0.70%)",
       "direction": "down",
       "source": "Yahoo Finance（自動更新）",
       "history": [
-        {
-          "date": "12/22",
-          "value": 9662.64,
-          "diff": -462.98
-        },
         {
           "date": "12/23",
           "value": 9831.27,
@@ -172,6 +167,11 @@
           "date": "12/30",
           "value": 9491.35,
           "diff": -143.45
+        },
+        {
+          "date": "12/31",
+          "value": 9425.26,
+          "diff": -66.09
         }
       ]
     }
