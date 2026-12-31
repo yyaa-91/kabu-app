@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 11:52",
+  "updatedAt": "2026-12-31 19:08",
   "liveCount": 4,
   "mode": "live",
   "indicators": [
@@ -51,9 +51,9 @@
       "name": "USD/JPY（ドル円）",
       "subName": "為替レート",
       "unit": "円",
-      "value": "162.38",
-      "rawPrice": 162.38,
-      "change": "-0.36 (-0.22%)",
+      "value": "162.55",
+      "rawPrice": 162.55,
+      "change": "-0.19 (-0.12%)",
       "direction": "down",
       "source": "Yahoo Finance（自動更新）",
       "history": [
@@ -84,8 +84,8 @@
         },
         {
           "date": "12/31",
-          "value": 162.38,
-          "diff": -0.36
+          "value": 162.55,
+          "diff": -0.19
         }
       ]
     },
