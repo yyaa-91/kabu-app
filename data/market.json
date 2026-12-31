@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 23:52",
+  "updatedAt": "2026-12-31 11:52",
   "liveCount": 4,
   "mode": "live",
   "indicators": [
@@ -51,17 +51,12 @@
       "name": "USD/JPY（ドル円）",
       "subName": "為替レート",
       "unit": "円",
-      "value": "162.31",
-      "rawPrice": 162.31,
-      "change": "-0.27 (-0.17%)",
+      "value": "162.38",
+      "rawPrice": 162.38,
+      "change": "-0.36 (-0.22%)",
       "direction": "down",
       "source": "Yahoo Finance（自動更新）",
       "history": [
-        {
-          "date": "12/22",
-          "value": 161.69,
-          "diff": 0.0
-        },
         {
           "date": "12/23",
           "value": 161.61,
@@ -84,8 +79,13 @@
         },
         {
           "date": "12/30",
-          "value": 162.31,
-          "diff": -0.27
+          "value": 162.74,
+          "diff": 0.16
+        },
+        {
+          "date": "12/31",
+          "value": 162.38,
+          "diff": -0.36
         }
       ]
     },
@@ -137,9 +137,9 @@
       "name": "SOX指数（半導体）",
       "subName": "米フィラデルフィア半導体",
       "unit": "pt",
-      "value": "9,634.62",
-      "rawPrice": 9634.62,
-      "change": "-0.18 (-0.00%)",
+      "value": "9,491.35",
+      "rawPrice": 9491.35,
+      "change": "-143.45 (-1.49%)",
       "direction": "down",
       "source": "Yahoo Finance（自動更新）",
       "history": [
@@ -170,8 +170,8 @@
         },
         {
           "date": "12/30",
-          "value": 9634.62,
-          "diff": -0.18
+          "value": 9491.35,
+          "diff": -143.45
         }
       ]
     }

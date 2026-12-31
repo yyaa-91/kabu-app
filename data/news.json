@@ -1,10 +1,87 @@
 {
-  "updatedAt": "2026-12-30 23:52",
+  "updatedAt": "2026-12-31 11:52",
   "liveCount": 15,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_14157187",
+      "id": "rss_91426206",
+      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
+      "summary": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2026-12-31 08:45",
+      "sortKey": 1798674321,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_15692580",
+      "title": "【日本株】“IP創出力”が高い｢エンタメ株｣の2銘柄！ トイホビー事業が9期連続最高益の｢バンダイナムコ｣、旧作だけでなく新規IPも売れている｢カプコン｣に注目",
+      "summary": "【日本株】“IP創出力”が高い｢エンタメ株｣の2銘柄！ トイホビー事業が9期連続最高益の｢バンダイナムコ｣、旧作だけでなく新規IPも売れている｢カプコン｣に注目 ダイヤモンド・オンライン",
+      "source": "ダイヤモンド・オンライン",
+      "publishedAt": "2026-12-31 08:00",
+      "sortKey": 1798671600,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JZ1ZzOFhoZXZleEVYem96SC1XWHNnNjYwMmgtRXhlRWhlSjhNVHpKY2lkOWtNUks3Q2ZCbC1zOXBiUEtKNEo3M2JCWXRENEtTbWNj?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_94460556",
+      "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ",
+      "summary": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31 07:59",
+      "sortKey": 1798671548,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_76892143",
+      "title": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前",
+      "summary": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前 ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-31 07:15",
+      "sortKey": 1798668922,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14eTllQmNld2d3c3E4V1VRS3Jzb0xQbkdyb01CR05Uc3FTdkQ2Z0M1TjZ1ODNiSGJnWlJLaEk0NnpJTTJSZ3RCUW53bkUxbndOZ2V5RmQwZ3hSSEh3U2FCZC1reW9xR1lTc29yUTdGTEFSa2c?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_34801570",
+      "title": "半導体株が乱高下、AIから非AIへマネー旋回 裾野広がる日本株健闘",
+      "summary": "半導体株が乱高下、AIから非AIへマネー旋回 裾野広がる日本株健闘 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2026-12-31 02:00",
+      "sortKey": 1798650000,
+      "category": "半導体・AI",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VR1VmdmhZejBLVWlJZi1JTHlKQW5YbTFCcFMzaHhSSmlWT2FjN2NkYjEtekNtN0lJcVltdG9qSUpYOHlKQUNsa3k2MFRXQ0NtWFZpT0xtYjNUUmVsVTNyQXRIMURCbDlvX05Keg?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_12232751",
+      "title": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ",
+      "summary": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ note",
+      "source": "note",
+      "publishedAt": "2026-12-31 01:03",
+      "sortKey": 1798646614,
+      "category": "為替・輸出",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWkpLaDN4ZjJuZ2ZfXy1oUDNrbXVhcjE4SW1ocXdJZEprTERTakE3NmFjV25SMUZjODJ6VDRIcEtkSEJiYnhTcG5pOGxaVUkyWEtrUGJIYTU3dw?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_49058794",
+      "title": "【テクニカル】日経平均株価テクニカル分析－5日線を支持に連続陽線で終了",
+      "summary": "【テクニカル】日経平均株価テクニカル分析－5日線を支持に連続陽線で終了 外為どっとコム",
+      "source": "外為どっとコム",
+      "publishedAt": "2026-12-31 00:43",
+      "sortKey": 1798645435,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNTgtUFVMbG9lMGlTb3BvUWVZdDh0Ry1SQ1M3YXowYkdmb3BzMzhyZlRxWlB6R3l6X0x0c2puNExtVHdLVEFaM1VsaUdJdzViVkpfMnFsRzJQVjduYndrVFM4QQ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_38223774",
       "title": "日銀利上げ１年に３度は37年ぶり",
       "summary": "日銀利上げ１年に３度は37年ぶり 朝日新聞",
       "source": "朝日新聞",
@@ -15,18 +92,7 @@
       "isLive": true
     },
     {
-      "id": "rss_79993507",
-      "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
-      "summary": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "2026-12-30 20:35",
-      "sortKey": 1798630556,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_61442866",
+      "id": "rss_33931878",
       "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
       "summary": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 野村證券",
       "source": "野村證券",
@@ -37,29 +103,7 @@
       "isLive": true
     },
     {
-      "id": "rss_9840855",
-      "title": "12月の日経平均、989円高 3カ月ぶり上昇",
-      "summary": "12月の日経平均、989円高 3カ月ぶり上昇 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-30 17:13",
-      "sortKey": 1798618389,
-      "category": "為替・輸出",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NMjFOSmY5eGlyNmJJTlBNaU13TDNZOWNFOXZjQzBlN2ZyNjA5aWpXcVRHcW5aN3A1dFBnVW91VkNyM3pPbTN1WUVyQlEzRTdHSzc0NWhyV21SemZqaVp0OGxOU004MEtuOWNuVw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_28310782",
-      "title": "東証で大納会、日経平均年末終値は6万1060円 1年で1万円超上昇",
-      "summary": "東証で大納会、日経平均年末終値は6万1060円 1年で1万円超上昇 ニッキンONLINE",
-      "source": "ニッキンONLINE",
-      "publishedAt": "2026-12-30 16:21",
-      "sortKey": 1798615260,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NG5KcEJJbDdvcUhhdkxNRkdFUXB0QURaZ2hPdDJzVUk1NE1raGxZRlp4alJ1SERtbGs1NmZlX0FoY2lDX3VZeFMwc1FYdEhLSFQxUXl3?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_59227233",
+      "id": "rss_54382460",
       "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大",
       "summary": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 朝日新聞",
       "source": "朝日新聞",
@@ -70,7 +114,7 @@
       "isLive": true
     },
     {
-      "id": "rss_14024019",
+      "id": "rss_83506612",
       "title": "東証大納会、日経平均は6万円台で年内を締め AI相場の1年、最高値更新へ",
       "summary": "東証大納会、日経平均は6万円台で年内を締め AI相場の1年、最高値更新へ BigGo ファイナンス",
       "source": "BigGo ファイナンス",
@@ -81,58 +125,14 @@
       "isLive": true
     },
     {
-      "id": "rss_457904",
-      "title": "【中継】東証「大納会」ことし1年の株価は AIめぐる期待と不安が交錯",
-      "summary": "【中継】東証「大納会」ことし1年の株価は AIめぐる期待と不安が交錯 ライブドアニュース",
-      "source": "ライブドアニュース",
-      "publishedAt": "2026-12-30 12:01",
-      "sortKey": 1798599663,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQVHdqZU1oREpMOTJkZzdEYVhQdXJnMHNvOEM5WllOakNWclRoWVh2T2oyM0lyWVdmTkVZb1Z5V0dLc3J2Tk84RTg0cHlvMU9jdmowM1R5QjR5akppZXBn?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_45428806",
-      "title": "日経平均株価急落の陰で高値更新した「読売３３３」 TOPIXとも異なる等ウエイト指数の特徴を解説 NFRC・久保田康允 野村CIO・宮嵜浩 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
-      "summary": "日経平均株価急落の陰で高値更新した「読売３３３」 TOPIXとも異なる等ウエイト指数の特徴を解説 NFRC・久保田康允 野村CIO・宮嵜浩 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-30 11:00",
-      "sortKey": 1798596000,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53SG90LXhXOUF6Sl9TWFBIU3BhWXdRNVhlSWpVR2l4aFJleVNsUXBiMnNZSDBFSENRUWxMdTE3ZXVtSU5odmNYQkRud1ZSazFma3FETENRekN1MjVDVUZV?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_91471904",
-      "title": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く",
-      "summary": "「日本国債、日銀利上げで金利低下 金融政策の信頼回復」 海外債券運用責任者に聞く 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-30 05:00",
-      "sortKey": 1798574400,
+      "id": "rss_82166143",
+      "title": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン）",
+      "summary": "実質GDP成長率がマイナスなのに「利上げ」を加速する日銀の“謎理論”（ダイヤモンド・オンライン） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-30 07:42",
+      "sortKey": 1798584137,
       "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGRJSnpCQlBwQWtRX29LdWRyWWhwVXVsalpwSjFpV0tpckpmSER3Z2tIMkZTNE1ZREd3SU8zUVczUW9SbjlqYVF6OVpCU0M0endHMEZ3Z1JwQVZrWF85RE1fMzNOU3V6WTBVeUhMMWZUOFBkTW1qYzREOXBoQkRHenNsbG1URmo5bkMyN0VrQU1oQkZ2RldmUm9BSjVMLWVVWWpr?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_16441805",
-      "title": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える",
-      "summary": "東京エレクトロンが大幅反発、前日比2.92%高の8,220円で取引を終える 재경일보",
-      "source": "재경일보",
-      "publishedAt": "2026-12-29 17:58",
-      "sortKey": 1798534688,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XZ1B6WE5qY2JfZmFOSkRjbkkyRUkzamJwVkZCaVNXRVFuS3RpWW9hS0o3THByN1c2Nmh0YzZwWGVYN3RVeFZkNm9KZlVxanA2SFhoWkwwMWxfYWtZcktmdm13Yw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_42029522",
-      "title": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落",
-      "summary": "キューバ空爆と対中半導体規制を受け、NY株価3指数が下落 재경일보",
-      "source": "재경일보",
-      "publishedAt": "2026-12-29 08:40",
-      "sortKey": 1798501200,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HNlBtVXhLWjhoU3U0Zm9FUXg3cXZWdjMtam01XzJkVm1uT01lZHdtWnRkR3Z6OHVubTlVLXgyLVIwaVFNcFVKdnRPM21Cb1RaMzJTRExQNG9zUjhZQ283LWhKdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nLTQ0bE9Id1ZWWDNHX1gta2JzR1dGTk50MGxydTRjWFJHVlBiVDNLTUpJWUV1OVQ5cUlpRnFaS0kzUWwwOHpIcE1NMTZGNUJVU1lHQzl5bEhyb2RLTHg1dGlOOXlmNFFrTGdnTjNKRm5NUkVZS3V4dVJtWlI1TlE?oc=5",
       "isLive": true
     }
   ]
