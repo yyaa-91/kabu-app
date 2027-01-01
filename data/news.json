@@ -1,10 +1,32 @@
 {
-  "updatedAt": "2027-01-01 11:58",
-  "liveCount": 15,
+  "updatedAt": "2027-01-01 19:38",
+  "liveCount": 14,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_57982260",
+      "id": "rss_63378166",
+      "title": "日経平均は5万5000〜6万円のボックス相場か 資産2億円投資家が見る2027年、生成AI株と自動車株の行方",
+      "summary": "日経平均は5万5000〜6万円のボックス相場か 資産2億円投資家が見る2027年、生成AI株と自動車株の行方 Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2027-01-01 15:10",
+      "sortKey": 1798783800,
+      "category": "半導体・AI",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kR1JxUExQS1ZOT2F3SXBrNW5LZHNOT3pMdmowbHFPeDgzdVFMVFF6NnZJanI5WHNrVTVHSlJ6YTd0S3k1R1BfNGxCVDBIZXV0MXJLMExDMnBhejBHbkRsWjRzbHBGSmk0bGJpbHRuOTZkREpDNGhwMENfMFZlSmM?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_911739",
+      "title": "日経平均1000円高でもさえない銘柄がある…100万円を10カ月で1000万円に増やした投資家が「売買代金」の急増に注目するワケ（みんかぶマガジン）",
+      "summary": "日経平均1000円高でもさえない銘柄がある…100万円を10カ月で1000万円に増やした投資家が「売買代金」の急増に注目するワケ（みんかぶマガジン） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2027-01-01 15:10",
+      "sortKey": 1798783800,
+      "category": "為替・輸出",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWDlrY0dKVDRnVmplU3g0bGk1OTZCRjdiZ0RrcHItLU5pX2R4elpNRUljT20yMXdWZ3lzSEh3ZFZaNXhiR1RkOVpqYk1LNUZPRmwzLWZGVkpnQUJNVDJKbmc2S0tJUnExb3BVa1JqcGRvYnI4WUxJVGpONURMemFXNzRKeHFWTWst?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_89704063",
       "title": "日銀が37年ぶりに年3回利上げへ、植田総裁下では7回目－短観も堅調、欧米中銀でも政策金利引き上げの波",
       "summary": "日銀が37年ぶりに年3回利上げへ、植田総裁下では7回目－短観も堅調、欧米中銀でも政策金利引き上げの波 TBS NEWS DIG",
       "source": "TBS NEWS DIG",
@@ -15,29 +37,7 @@
       "isLive": true
     },
     {
-      "id": "rss_71649833",
-      "title": "日経平均株価の指数情報・推移",
-      "summary": "日経平均株価の指数情報・推移 Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "2027-01-01 09:09",
-      "sortKey": 1798762156,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_30278473",
-      "title": "インド株、11年連続上昇に黄信号－日経平均以来の快挙は困難か フォトギャラリー | TBS CROSS DIG with Bloomberg",
-      "summary": "インド株、11年連続上昇に黄信号－日経平均以来の快挙は困難か フォトギャラリー | TBS CROSS DIG with Bloomberg TBS NEWS DIG",
-      "source": "TBS NEWS DIG",
-      "publishedAt": "2027-01-01 08:00",
-      "sortKey": 1798758000,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTJXUW9RRmlyTGZ0c3VVUGtaTWl1Wk90MWxZcldQWmZjZUdiU3h1NjFhV0IwX0x5SFNTY29BNEVwV1ZGUm1ZSmFLVVJHeWJaakNNODU1Ti1aVjZJR2VFWUdRR0hrUnNCZUNpc0dsODU0X1p6UU85Vl8tYk1ZZVVaTmp5WU1hSk0?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_15316692",
+      "id": "rss_25905203",
       "title": "日銀、利上げ１・５％に 今年３回目、３７年ぶり",
       "summary": "日銀、利上げ１・５％に 今年３回目、３７年ぶり 山陽新聞",
       "source": "山陽新聞",
@@ -48,7 +48,7 @@
       "isLive": true
     },
     {
-      "id": "rss_27052570",
+      "id": "rss_63938393",
       "title": "2027年の日経平均株価見通し｜「未辛抱」の年、7万円台を再び目指せるか？大発会後の注目点と年間展望 2027年1月1日",
       "summary": "2027年の日経平均株価見通し｜「未辛抱」の年、7万円台を再び目指せるか？大発会後の注目点と年間展望 2027年1月1日 外為どっとコム",
       "source": "外為どっとコム",
@@ -59,29 +59,7 @@
       "isLive": true
     },
     {
-      "id": "rss_98765430",
-      "title": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円",
-      "summary": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2027-01-01 06:49",
-      "sortKey": 1798753764,
-      "category": "為替・輸出",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdElNOGFpZGRHd3lYYjZObGtqLU43cFd6enVRbFJKTnc0T2NoelhrcGxuMnBtLUtQb0hMa1kxZFRkUGExOHZCVWlQdFBSdEtCLUhTWnViM0t1VmtuMWFOVS0tQURwd1pNSWt6cA?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_43438175",
-      "title": "2027年ドル円相場は「150円～160円台前半」が続く、インフレ期待2％定着で円安が“常態化” | 為替ウォッチ",
-      "summary": "2027年ドル円相場は「150円～160円台前半」が続く、インフレ期待2％定着で円安が“常態化” | 為替ウォッチ ダイヤモンド・オンライン",
-      "source": "ダイヤモンド・オンライン",
-      "publishedAt": "2027-01-01 04:30",
-      "sortKey": 1798745400,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYNzhWQ19oQ0NjY1dtRjNCdGFFOVlVR3FtaEI3SXEzOFNwVlIzT2FlWHhVQUtwdmxlaTE2RmhxbmQ0emVKQTlLMFNZOTE?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_24134799",
+      "id": "rss_20121992",
       "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待",
       "summary": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待 日本経済新聞",
       "source": "日本経済新聞",
@@ -92,7 +70,18 @@
       "isLive": true
     },
     {
-      "id": "rss_31080516",
+      "id": "rss_72603439",
+      "title": "波乱の日本株、陽はまた昇る 日経ヴェリタスで長期戦略",
+      "summary": "波乱の日本株、陽はまた昇る 日経ヴェリタスで長期戦略 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2027-01-01 00:00",
+      "sortKey": 1798729200,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wUDdxTG5zT2Nid2N0b0dIOVp3SFhXRXZIcjVRaHpRQ2piYWludzlCOW9MVVpHNmhHd2JFR1JBcUl5bS15V1psSWQtVWk4S2djbU12RU5DRnhrSGxFVmNUOWM2S09mOGg0TktHRQ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_93058618",
       "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ",
       "summary": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ Reuters",
       "source": "Reuters",
@@ -103,7 +92,7 @@
       "isLive": true
     },
     {
-      "id": "rss_29782608",
+      "id": "rss_74280953",
       "title": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前",
       "summary": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前 ニコニコニュース",
       "source": "ニコニコニュース",
@@ -114,7 +103,7 @@
       "isLive": true
     },
     {
-      "id": "rss_98027406",
+      "id": "rss_49175371",
       "title": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ",
       "summary": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ note",
       "source": "note",
@@ -125,7 +114,7 @@
       "isLive": true
     },
     {
-      "id": "rss_33285622",
+      "id": "rss_81431966",
       "title": "米国株は小動き、FOMC議事要旨に注目－円は162円20銭台に上昇",
       "summary": "米国株は小動き、FOMC議事要旨に注目－円は162円20銭台に上昇 Bloomberg.com",
       "source": "Bloomberg.com",
@@ -133,6 +122,17 @@
       "sortKey": 1798643605,
       "category": "日銀・FOMC",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PYzJPLVJYa19VR0EwY2VBRHFGdWVQQzlZeEoxYkd3enRCV2tEeS1hQTRtTF8zMlNEQ1J5UnJCQTBJQzIzeFFIMlBRQ3MzN3Jjc05CTlBqU3Y5UWs3MEQ1T1BWUGQ5YThFZFZjU01kVkU0eHIyZTZn?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_68433513",
+      "title": "2027年の円金利見通し 政策金利1.75％で利上げ終了なら、秋の長期金利は2％台前半に 野村證券・宍戸知暁",
+      "summary": "2027年の円金利見通し 政策金利1.75％で利上げ終了なら、秋の長期金利は2％台前半に 野村證券・宍戸知暁 野村證券",
+      "source": "野村證券",
+      "publishedAt": "2026-12-30 12:52",
+      "sortKey": 1798602773,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UakRVMEtHZERUMTYyZkZIaEthXzRuZGpZME1OWGhOMDhQNmJtTExueUk3UnM5ZV9LdUIzTW90WXRDVVp0dzRlS0syM2wwY1FJZ3lHQml3cks2Y1RLR0JR?oc=5",
       "isLive": true
     }
   ]
