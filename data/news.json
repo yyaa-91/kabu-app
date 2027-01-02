@@ -1,10 +1,65 @@
 {
-  "updatedAt": "2027-01-02 11:48",
+  "updatedAt": "2027-01-02 18:52",
   "liveCount": 15,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_78780668",
+      "id": "rss_3680380",
+      "title": "日経平均株価の指数情報・推移",
+      "summary": "日経平均株価の指数情報・推移 Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2027-01-02 18:20",
+      "sortKey": 1798881602,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_98166846",
+      "title": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会",
+      "summary": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会 日本経済新聞",
+      "source": "日本経済新聞",
+      "publishedAt": "2027-01-02 17:31",
+      "sortKey": 1798878677,
+      "category": "原油・地政学",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVllqMXJmNE9pemEyT0ZEUDdqUzM5UHpLT2NMY0hqWXhDMC1yUEJ4cEFTOWk2aTQ1a3lMcWxlX0J3ZHF0SWJfU1JvZkl1LWlKYWo5dGprc1k2VENYNHpBeWpoaUJUaU1KWmQzag?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_37282150",
+      "title": "iFreeETF 日経平均インバース・インデックス【1456】：株価・株式情報（夜間PTS含む）",
+      "summary": "iFreeETF 日経平均インバース・インデックス【1456】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2027-01-02 16:01",
+      "sortKey": 1798873303,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11MlJFeldueGN1aVlYSkktdmZpWFlCYUMtREh4bjlabWZnd2cxaTJWdm15T1NOSUZyclNETUhMUG5jVVhpRDZ4aDRwb1JWOFpPN0E?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_510291",
+      "title": "米のイラン再攻撃でアジア株安・ドル高の展開か、原油相場が鍵との声",
+      "summary": "米のイラン再攻撃でアジア株安・ドル高の展開か、原油相場が鍵との声 Bloomberg",
+      "source": "Bloomberg",
+      "publishedAt": "2027-01-02 13:57",
+      "sortKey": 1798865820,
+      "category": "原油・地政学",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6WnVGYkRrV0dRczJwajE5Q21ZNl9DbUttSFc1VTBzbnowRkFtaXJ1Sm9YUExYZnBwNXRFcGlQVTFfQ1J0cHpuQldadTh3dW80NWc4dGJyTEstRW9hVFdKU1FXU1pWYkcxQ1l1VEt4RFc1cEJuVHdv?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_46254461",
+      "title": "金融引き締め「まだ距離」 日銀委員、12月会合意見：ニュース",
+      "summary": "金融引き締め「まだ距離」 日銀委員、12月会合意見：ニュース 中日BIZナビ",
+      "source": "中日BIZナビ",
+      "publishedAt": "2027-01-02 10:31",
+      "sortKey": 1798853515,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SNE1pYWpNVG1aajVQamFJWEpTWHREY2hidmZpZmlFd01jVG1LUXpBOEgtbjducVhWb1ZmQkdINTNoNXJYc3RrYVNPNnFNb3RVRmRLRkpFckt0Y2ZWZmltRFUyal8?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_56294481",
       "title": "【日本株】2027年に株価上昇が見込める｢業種｣や｢テーマ｣を発表！｢情報通信｣や｢機械｣を有力視するアナリストが多いほか、｢防衛｣｢宇宙｣｢IP｣に期待する声も！",
       "summary": "【日本株】2027年に株価上昇が見込める｢業種｣や｢テーマ｣を発表！｢情報通信｣や｢機械｣を有力視するアナリストが多いほか、｢防衛｣｢宇宙｣｢IP｣に期待する声も！ ダイヤモンド・オンライン",
       "source": "ダイヤモンド・オンライン",
@@ -15,7 +70,7 @@
       "isLive": true
     },
     {
-      "id": "rss_43244414",
+      "id": "rss_38056777",
       "title": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO）",
       "summary": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO） Yahoo!ニュース",
       "source": "Yahoo!ニュース",
@@ -26,29 +81,51 @@
       "isLive": true
     },
     {
-      "id": "rss_32715079",
-      "title": "日経平均高配当利回り株ファンドII【0331124B】：基準価格・投資信託情報",
-      "summary": "日経平均高配当利回り株ファンドII【0331124B】：基準価格・投資信託情報 Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "publishedAt": "2027-01-02 04:46",
-      "sortKey": 1798832819,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43V21YSDdnVTJub2U0Mk9nR0NGb0lHa1VVRXh1czktc0NmNVV1VzMwZHpCLXJaSkNJRGstZ2cwMk14by1wYlc4WDVIVkxIZWtCb0d4cg?oc=5",
+      "id": "rss_45552306",
+      "title": "画像 | 【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
+      "summary": "画像 | 【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し 東洋経済オンライン",
+      "source": "東洋経済オンライン",
+      "publishedAt": "2027-01-02 06:00",
+      "sortKey": 1798837200,
+      "category": "原油・地政学",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBibi1vLWFQZUZoaVBpZ2tRZ1MxcVdEdXJxU1NiMFVTUzJpTU1rYjlVQkpSdk90cm1zbmRlSTdIOGhqV0dGSHJKeFhVaEFrQk03SDJwUkxMRQ?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_26069259",
-      "title": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円",
-      "summary": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円 日本経済新聞",
+      "id": "rss_20915672",
+      "title": "26年末の韓国SKとサムスン株安 目標株価引き下げに動揺、米規制の影",
+      "summary": "26年末の韓国SKとサムスン株安 目標株価引き下げに動揺、米規制の影 日本経済新聞",
       "source": "日本経済新聞",
-      "publishedAt": "2027-01-01 06:49",
-      "sortKey": 1798753764,
-      "category": "為替・輸出",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdElNOGFpZGRHd3lYYjZObGtqLU43cFd6enVRbFJKTnc0T2NoelhrcGxuMnBtLUtQb0hMa1kxZFRkUGExOHZCVWlQdFBSdEtCLUhTWnViM0t1VmtuMWFOVS0tQURwd1pNSWt6cA?oc=5",
+      "publishedAt": "2027-01-02 04:30",
+      "sortKey": 1798831800,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYmR4WVNrTlJVZnVzUEVLZ3BmcXZBOEprVGxxbGMtYVdkOHFLRjhGdnhQbnJibWdxbGRMcmZGdzFyRDVyMVdFZW9YOUM5TzU5UVlJOHpBZWxFQk5LY1NjNXRaR1lFMk5ONXhIMg?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_54991185",
+      "id": "rss_24663894",
+      "title": "日銀利上げ岡山県経済への影響は 商科大・田中学部長に聞く",
+      "summary": "日銀利上げ岡山県経済への影響は 商科大・田中学部長に聞く 山陽新聞",
+      "source": "山陽新聞",
+      "publishedAt": "2027-01-01 11:53",
+      "sortKey": 1798772007,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iMVBGRktpU1FzcUxEU09NMHJiRjY3LU5jOGZRcHpMa3EwU2MtWllEbVhRNTU0WDZVdGhWZTdGTHYybzliSnE3a2FweGRQZEZ5M1E?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_70862167",
+      "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
+      "summary": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 野村證券",
+      "source": "野村證券",
+      "publishedAt": "2026-12-31 14:21",
+      "sortKey": 1798694474,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_20838029",
       "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ",
       "summary": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ Reuters",
       "source": "Reuters",
@@ -56,83 +133,6 @@
       "sortKey": 1798671664,
       "category": "日銀・FOMC",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVozckpHSUUzWVdMRlh4QUxLNG1yTXVMMlNDUUpzQjk3emFsMk1Gcnh4dWxPRHVGajRnTThvY2M3V2hyaHNzalVEeS1UWVJrT1FzQ2FJQTNza2xQNkMzQ1c2NjhTT2dvelpkbW1sd19rOS04UktSTlYxWkVoYkhGQUs0SkhMdG9YRV9hd0M3NU4?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_15002921",
-      "title": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前",
-      "summary": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前 ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-31 07:15",
-      "sortKey": 1798668922,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14eTllQmNld2d3c3E4V1VRS3Jzb0xQbkdyb01CR05Uc3FTdkQ2Z0M1TjZ1ODNiSGJnWlJLaEk0NnpJTTJSZ3RCUW53bkUxbndOZ2V5RmQwZ3hSSEh3U2FCZC1reW9xR1lTc29yUTdGTEFSa2c?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_47797031",
-      "title": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ",
-      "summary": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ note",
-      "source": "note",
-      "publishedAt": "2026-12-31 01:03",
-      "sortKey": 1798646614,
-      "category": "為替・輸出",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zWkpLaDN4ZjJuZ2ZfXy1oUDNrbXVhcjE4SW1ocXdJZEprTERTakE3NmFjV25SMUZjODJ6VDRIcEtkSEJiYnhTcG5pOGxaVUkyWEtrUGJIYTU3dw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_30572620",
-      "title": "米国株は小動き、FOMC議事要旨に注目－円は162円20銭台に上昇",
-      "summary": "米国株は小動き、FOMC議事要旨に注目－円は162円20銭台に上昇 Bloomberg.com",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-31 00:13",
-      "sortKey": 1798643605,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PYzJPLVJYa19VR0EwY2VBRHFGdWVQQzlZeEoxYkd3enRCV2tEeS1hQTRtTF8zMlNEQ1J5UnJCQTBJQzIzeFFIMlBRQ3MzN3Jjc05CTlBqU3Y5UWs3MEQ1T1BWUGQ5YThFZFZjU01kVkU0eHIyZTZn?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_28742839",
-      "title": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説",
-      "summary": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-30 17:00",
-      "sortKey": 1798617600,
-      "category": "為替・輸出",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83LTJRUHM1TzAzT3VVNEp0MGFwRV9oTVR0bkpyV2RUNHBJMGJoMmcxRDdjNGxGOVlKaDJqRFVwVHV2R1JQS3c2RWNNMTdNamhKYzVXTmhjTzNiZkN4MXlF?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_69959979",
-      "title": "年初から日経平均株価7万円までの上がった銘柄下がった銘柄 上半期の振り返りと下半期の投資テーマを展望 野村證券・大坂隼矢 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
-      "summary": "年初から日経平均株価7万円までの上がった銘柄下がった銘柄 上半期の振り返りと下半期の投資テーマを展望 野村證券・大坂隼矢 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-30 17:00",
-      "sortKey": 1798617600,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55SEMxR2J2S3BjRnR6NE8tdWVLal9MRVFFNmRyRERlTHdBYkNMdVM0TDdPU1JYWTQ3X1BaT3o3U2NzRkZlMFdmamUwdHoxellEOXlWQ3dLbEFjbEk4dGI0?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_15288603",
-      "title": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説",
-      "summary": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-30 17:00",
-      "sortKey": 1798617600,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwY0Q3T0lSemxfX1Y3MVZ6U0o5czNMVld1QW1hT2pjZ1hqYWw1M1pVRW9uN0x5dFNXRjl2SXVwcVB4bnZibGRCYkVVU0pWZ2xvRC16OGxKRHktRjdBajFZ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_13713419",
-      "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平",
-      "summary": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-30 17:00",
-      "sortKey": 1798617600,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
       "isLive": true
     }
   ]
