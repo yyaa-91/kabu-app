@@ -1,32 +1,43 @@
 {
-  "updatedAt": "2027-01-02 00:33",
+  "updatedAt": "2027-01-02 11:48",
   "liveCount": 15,
   "mode": "live_rss",
   "items": [
     {
-      "id": "rss_10523610",
-      "title": "日銀、利上げ１・５％に 今年３回目、３７年ぶり",
-      "summary": "日銀、利上げ１・５％に 今年３回目、３７年ぶり 山陽新聞",
-      "source": "山陽新聞",
-      "publishedAt": "2027-01-01 07:12",
-      "sortKey": 1798755154,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kX1VodklRVm01Qk9CVVA3S2RfVFVIVFRLUVhsQ2l4a1JkS2xGN0ZNSkJiRU9jSlRxa0xMV2xQc0pLVEw1UnIzZW5xcWMtZXhIM3c?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_56161384",
-      "title": "2027年の日経平均株価見通し｜「未辛抱」の年、7万円台を再び目指せるか？大発会後の注目点と年間展望 2027年1月1日",
-      "summary": "2027年の日経平均株価見通し｜「未辛抱」の年、7万円台を再び目指せるか？大発会後の注目点と年間展望 2027年1月1日 外為どっとコム",
-      "source": "外為どっとコム",
-      "publishedAt": "2027-01-01 07:00",
-      "sortKey": 1798754419,
+      "id": "rss_78780668",
+      "title": "【日本株】2027年に株価上昇が見込める｢業種｣や｢テーマ｣を発表！｢情報通信｣や｢機械｣を有力視するアナリストが多いほか、｢防衛｣｢宇宙｣｢IP｣に期待する声も！",
+      "summary": "【日本株】2027年に株価上昇が見込める｢業種｣や｢テーマ｣を発表！｢情報通信｣や｢機械｣を有力視するアナリストが多いほか、｢防衛｣｢宇宙｣｢IP｣に期待する声も！ ダイヤモンド・オンライン",
+      "source": "ダイヤモンド・オンライン",
+      "publishedAt": "2027-01-02 08:00",
+      "sortKey": 1798844400,
       "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HY0xzaktveEljNHVrNGtNcGhPdHRFYWZ5Y1pqWmlOUDdBakVSWW0tQnhXaFRGN2E0a2ROTkZNVzJMOTBLcThCMkJQM0NNaUhCN3ZJNzhha2JnTUpLTzY0Wnh3QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56MXc3aTVicDdobm94WjNsVVZDVWs2WHk1cnlRaTNieEowbW93c0xxSGFldW9UVDlDVEhRanNqZ2dwMndCTURxUnJLMnFWd091RWhZ?oc=5",
       "isLive": true
     },
     {
-      "id": "rss_44863173",
+      "id": "rss_43244414",
+      "title": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO）",
+      "summary": "【1月債の日程】日銀が利上げしても「個人向け国債」の利率が上がるとは限らない、1月分は6日に公表・7日から募集（LIMO） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2027-01-02 06:50",
+      "sortKey": 1798840200,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PdWNwaTI1UWZpdHJiRzVnS0hCRGRqMWhhWmVDQXRuLVczdUZwWkJoSGxJZ0ozcWh3MkhUWFg1aURZSHpLbk1xdlpjUGRXQjJwWENkN2FTeHBGeFV0TmVwWUZ6MUhad0x3SnJjVjlHa3JmbmZPZF9TMWdoeWoxb00?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_32715079",
+      "title": "日経平均高配当利回り株ファンドII【0331124B】：基準価格・投資信託情報",
+      "summary": "日経平均高配当利回り株ファンドII【0331124B】：基準価格・投資信託情報 Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "publishedAt": "2027-01-02 04:46",
+      "sortKey": 1798832819,
+      "category": "日経・相場",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43V21YSDdnVTJub2U0Mk9nR0NGb0lHa1VVRXh1czktc0NmNVV1VzMwZHpCLXJaSkNJRGstZ2cwMk14by1wYlc4WDVIVkxIZWtCb0d4cg?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_26069259",
       "title": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円",
       "summary": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円 日本経済新聞",
       "source": "日本経済新聞",
@@ -37,51 +48,7 @@
       "isLive": true
     },
     {
-      "id": "rss_72232089",
-      "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待",
-      "summary": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2027-01-01 02:00",
-      "sortKey": 1798736400,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_19513731",
-      "title": "波乱の日本株、陽はまた昇る 日経ヴェリタスで長期戦略",
-      "summary": "波乱の日本株、陽はまた昇る 日経ヴェリタスで長期戦略 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2027-01-01 00:00",
-      "sortKey": 1798729200,
-      "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wUDdxTG5zT2Nid2N0b0dIOVp3SFhXRXZIcjVRaHpRQ2piYWludzlCOW9MVVpHNmhHd2JFR1JBcUl5bS15V1psSWQtVWk4S2djbU12RU5DRnhrSGxFVmNUOWM2S09mOGg0TktHRQ?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_11905589",
-      "title": "ｉシェアーズ 日本株 半導体メーカー トップ １０ ＥＴＦ （ＭＳＣＩ）[690A]の市場価格は「日経会社情報DIGITAL」。",
-      "summary": "ｉシェアーズ 日本株 半導体メーカー トップ １０ ＥＴＦ （ＭＳＣＩ）[690A]の市場価格は「日経会社情報DIGITAL」。 日本経済新聞",
-      "source": "日本経済新聞",
-      "publishedAt": "2026-12-31 18:08",
-      "sortKey": 1798708107,
-      "category": "半導体・AI",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zb01MeVZ0RERMN3VmU3ZJREVCNTJUUXAzcU10emM0MEMxeTFvOXJaMXBxQllMM3ktX1AtdWZNdF8tZFlNbWJTSG0xZ3R5NTVYcWhBanR1UnZvTXFXNUVfR1VlZU1Ndw?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_76890194",
-      "title": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝",
-      "summary": "「日銀短観」から探る、利上げが設備投資に与える影響 経済統計の見方 野村證券・伊藤勇輝 野村證券",
-      "source": "野村證券",
-      "publishedAt": "2026-12-31 14:21",
-      "sortKey": 1798694474,
-      "category": "日銀・FOMC",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YXNBOTlIYXZZdjVkenF0emdpYWR3S0x4YXNZNF82NVFCUm9Nal9zYXdoMEdiMTVlX3U2aHQ3RFJUdVJQT1NnWmsxYnQ0UHEzSzNDVzAyVnRtZkNjdFRz?oc=5",
-      "isLive": true
-    },
-    {
-      "id": "rss_8273313",
+      "id": "rss_54991185",
       "title": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ",
       "summary": "〔展望2027〕日銀利上げ局面終了が視野、長期金利は3％付近を天井に後半低下へ Reuters",
       "source": "Reuters",
@@ -92,7 +59,7 @@
       "isLive": true
     },
     {
-      "id": "rss_66762704",
+      "id": "rss_15002921",
       "title": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前",
       "summary": "オルカンでもS&P500でも金でもない…FPが検証｢年初の100万が132万円になった｣2026年の\"勝ち組\"投資先の名前 ニコニコニュース",
       "source": "ニコニコニュース",
@@ -103,7 +70,7 @@
       "isLive": true
     },
     {
-      "id": "rss_92500983",
+      "id": "rss_47797031",
       "title": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ",
       "summary": "堅調だった2026年日本株、為替市場ではドル独歩高｜大橋ひろこ note",
       "source": "note",
@@ -114,7 +81,7 @@
       "isLive": true
     },
     {
-      "id": "rss_55356167",
+      "id": "rss_30572620",
       "title": "米国株は小動き、FOMC議事要旨に注目－円は162円20銭台に上昇",
       "summary": "米国株は小動き、FOMC議事要旨に注目－円は162円20銭台に上昇 Bloomberg.com",
       "source": "Bloomberg.com",
@@ -125,14 +92,47 @@
       "isLive": true
     },
     {
-      "id": "rss_58981783",
-      "title": "住友商事(株)【8053】：掲示板",
-      "summary": "住友商事(株)【8053】：掲示板 Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
+      "id": "rss_28742839",
+      "title": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説",
+      "summary": "日本株の転換点は10月末から11月上旬か ハイテク決算・日米MPM・米中間選挙がカタリスト 野村證券ストラテジストが解説 野村證券",
+      "source": "野村證券",
+      "publishedAt": "2026-12-30 17:00",
+      "sortKey": 1798617600,
+      "category": "為替・輸出",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83LTJRUHM1TzAzT3VVNEp0MGFwRV9oTVR0bkpyV2RUNHBJMGJoMmcxRDdjNGxGOVlKaDJqRFVwVHV2R1JQS3c2RWNNMTdNamhKYzVXTmhjTzNiZkN4MXlF?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_69959979",
+      "title": "年初から日経平均株価7万円までの上がった銘柄下がった銘柄 上半期の振り返りと下半期の投資テーマを展望 野村證券・大坂隼矢 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ",
+      "summary": "年初から日経平均株価7万円までの上がった銘柄下がった銘柄 上半期の振り返りと下半期の投資テーマを展望 野村證券・大坂隼矢 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ 野村證券",
+      "source": "野村證券",
       "publishedAt": "2026-12-30 17:00",
       "sortKey": 1798617600,
       "category": "日経・相場",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VldINUJtVDdIbEhDWUYxai1QcEN2N2FobDBnVHBESlpvM2d2clhUZDI1WmNOdTZnd0Q4SGVVNWt6dHhDanMtMkNOS1hVZ2d6YmxoWHlMSkpEdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55SEMxR2J2S3BjRnR6NE8tdWVLal9MRVFFNmRyRERlTHdBYkNMdVM0TDdPU1JYWTQ3X1BaT3o3U2NzRkZlMFdmamUwdHoxellEOXlWQ3dLbEFjbEk4dGI0?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_15288603",
+      "title": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説",
+      "summary": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 野村證券",
+      "source": "野村證券",
+      "publishedAt": "2026-12-30 17:00",
+      "sortKey": 1798617600,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwY0Q3T0lSemxfX1Y3MVZ6U0o5czNMVld1QW1hT2pjZ1hqYWw1M1pVRW9uN0x5dFNXRjl2SXVwcVB4bnZibGRCYkVVU0pWZ2xvRC16OGxKRHktRjdBajFZ?oc=5",
+      "isLive": true
+    },
+    {
+      "id": "rss_13713419",
+      "title": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平",
+      "summary": "日銀、政策金利1.5％に引き上げ決定 野村證券は2027年3月の利上げ後、据え置きを予想 野村證券・森田京平 野村證券",
+      "source": "野村證券",
+      "publishedAt": "2026-12-30 17:00",
+      "sortKey": 1798617600,
+      "category": "日銀・FOMC",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MHdEcnRibmp1Rjh0WWlWazMtT0toanhzQkRYUDNvWVFxRkJWSWlOakRNLTAtNEJ5NC1ocnA5OWJUVklxNzc1QlIyOXp4c0FrQUl3UkdtVWowa09sSDlB?oc=5",
       "isLive": true
     }
   ]
